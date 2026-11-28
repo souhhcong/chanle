@@ -887,7 +887,7 @@ function shareText() {
     .map((item) => (item.correct ? "🟩" : item.kind === "reveal" ? "🟨" : "⬜"))
     .concat(Array(Math.max(0, MAX_ATTEMPTS - attempts.length)).fill("⬛"))
     .join("");
-  return `chanle #${String(currentCase.id).padStart(3, "0")} · ${GAME_LABELS[gameType]} · ${categoryLabel()} · ${DIFFICULTY_LABELS[difficulty]} ${solvedAt || "X"}/${MAX_ATTEMPTS}\n${marks}\nhttps://souhhcong.github.io/`;
+  return `chanle #${String(currentCase.id).padStart(3, "0")} · ${GAME_LABELS[gameType]} · ${categoryLabel()} · ${DIFFICULTY_LABELS[difficulty]} ${solvedAt || "X"}/${MAX_ATTEMPTS}\n${marks}\nhttps://souhhcong.github.io/chanle/`;
 }
 
 function ankiText() {

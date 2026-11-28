@@ -1,6 +1,6 @@
 # chanle
 
-`chanle` is a Vietnamese diagnosis guessing game for medical students. It includes 300 distinct fictional conditions, each with six clinical clues (1,800 clues), and runs as a static site on GitHub Pages at `https://souhhcong.github.io/`. The clinical clues come from the source-verified medical dataset. Treatment mode (**Kế hoạch điều trị**) is paused: its controls are removed, and the treatment plans kept for 39 cases stay in `revision-data.json` for a later return.
+`chanle` is a Vietnamese diagnosis guessing game for medical students. It includes 300 distinct fictional conditions, each with six clinical clues (1,800 clues), and runs as a static site on GitHub Pages at `https://souhhcong.github.io/chanle/`. The clinical clues come from the source-verified medical dataset. Treatment mode (**Kế hoạch điều trị**) is paused: its controls are removed, and the treatment plans kept for 39 cases stay in `revision-data.json` for a later return.
 
 Each case is a clinical vignette that starts with one clue and allows six guesses. An incorrect guess reveals another clue; opening a clue manually also spends one guess and is recorded separately in the history. Five manual reveals leave one final guess. **Bỏ cuộc** ends the round as unsolved and opens the full answer and explanation. Daily progress preserves reveals and give-ups across reloads. Shared results show manual reveals as yellow squares.
 
@@ -156,11 +156,13 @@ The [central source list](scripts/medical-knowledge/source-sites.json) indexes s
 
 ## Deploy to GitHub Pages
 
-For a user site, put these files in the root of the `souhhcong.github.io` repository and push to `main`. GitHub Pages will serve the site from the repository root at:
+This repository is a GitHub Pages project site. Push to `main` and GitHub Pages serves the repository root at:
 
 ```text
-https://souhhcong.github.io/
+https://souhhcong.github.io/chanle/
 ```
+
+Keep asset and data URLs relative so the game works under the `/chanle/` path. The `souhhcong.github.io` user site redirects its old root URL here.
 
 The `.nojekyll` file is included so GitHub Pages serves the static assets exactly as written.
 
