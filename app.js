@@ -293,6 +293,7 @@ const elements = {
   playTip: $("#play-tip"),
   roundStatus: $("#round-status"),
   reviewNext: $("#review-next"),
+  reviewNextLabel: $("#review-next-label"),
   caseNumber: $("#case-number"),
   modeLabel: $("#mode-label"),
   caseTitle: $("#case-title"),
@@ -603,10 +604,12 @@ function render() {
     return `<span class="attempt-dot ${state}" aria-hidden="true"></span>`;
   }).join("");
   elements.attemptTrack.setAttribute("aria-label", `Đã dùng ${attempts.length} trên ${MAX_ATTEMPTS} lượt đoán`);
-  elements.roundStatus.textContent = gaveUp ? "Đã bỏ cuộc" : finished ? "Ca đã hoàn thành" : "Đáp án sẽ mở khi ca kết thúc";
+  elements.roundStatus.textContent = gaveUp ? "Đã bỏ cuộc" : finished ? "Ca đã hoàn thành" : "";
   elements.playTip.textContent = "Chọn từ gợi ý hoặc tự nhập tên bệnh, tên tương đương hay mã ICD. Không cần gõ đúng dấu tiếng Việt.";
   elements.modeLabel.textContent = `${mode === "daily" ? "Ca hằng ngày" : "Luyện tập"}\u00a0· ${GAME_LABELS[gameType]}\u00a0· ${DIFFICULTY_LABELS[difficulty]}`;
-  elements.next.disabled = elements.reviewNext.disabled = mode === "daily";
+  // The daily case is one per day, so its result card offers practice instead of a dead "next case" button.
+  elements.next.disabled = elements.next.hidden = mode === "daily";
+  elements.reviewNextLabel.textContent = mode === "daily" ? "Luyện tập thêm" : "Ca tiếp theo";
   // Also covers an unsolved round restored from a saved daily state.
   if (finished && !attempts.some((item) => item.correct)) {
     const lead = gaveUp ? "Đã bỏ cuộc" : "Đã hết lượt đoán";
@@ -714,6 +717,23 @@ function guessedKeys() {
   return keys;
 }
 
+// First-time visitors get a short welcome popup once; closing it in any way marks it as seen.
+const INTRO_KEY = "chanle-intro-seen-v1";
+
+function showWelcome() {
+  const welcome = $("#welcome");
+  if (!welcome?.showModal) return;
+  let seen = false;
+  try { seen = localStorage.getItem(INTRO_KEY) === "1"; } catch { /* storage unavailable: show it */ }
+  // A player with a round already in progress is not new, whatever the storage says.
+  if (seen || attempts.length > 0 || finished) return;
+  welcome.addEventListener("close", () => {
+    try { localStorage.setItem(INTRO_KEY, "1"); } catch { /* storage unavailable */ }
+  }, { once: true });
+  welcome.showModal();
+  $("#welcome-start")?.focus();
+}
+
 function submitGuess(event) {
   closeSuggestions();
   event.preventDefault();
@@ -768,7 +788,7 @@ function revealClue() {
     finish(false);
     return;
   }
-  elements.feedback.textContent = "Đã mở thêm dữ kiện";
+  elements.feedback.textContent = "Đã mở thêm dữ kiện · mất 1 lượt đoán";
   elements.feedback.className = "feedback";
   render();
 }
@@ -1054,6 +1074,7 @@ async function init() {
   syncControls();
   setCase(preview?.caseData || dailyCase(), !preview);
   if (preview) rememberPracticeCase(currentCase);
+  if (!preview) showWelcome();
 
   elements.form.addEventListener("submit", submitGuess);
   bindSuggestions();
@@ -1069,7 +1090,11 @@ async function init() {
     if (toNext) nextCase();
     else switchMode("practice");
   });
-  elements.reviewNext.addEventListener("click", nextCase);
+  elements.reviewNext.addEventListener("click", () => {
+    if (mode !== "daily") return nextCase();
+    elements.resultCard.close?.();
+    switchMode("practice");
+  });
   elements.copyShare.addEventListener("click", () => copyText(shareText(), elements.copyShare));
   elements.copyAnki.addEventListener("click", () => copyText(ankiText(), elements.copyAnki));
   elements.difficulty.addEventListener("change", () => switchDifficulty(elements.difficulty.value));
@@ -1083,7 +1108,7 @@ async function init() {
   document.querySelectorAll("[data-close]").forEach((button) => {
     button.addEventListener("click", () => $(`#${button.dataset.close}`).close());
   });
-  for (const id of ["#help", "#result-card", "#settings"]) {
+  for (const id of ["#help", "#result-card", "#settings", "#welcome"]) {
     $(id).addEventListener("click", (event) => {
       if (event.target === $(id)) $(id).close();
     });

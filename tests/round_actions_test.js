@@ -51,7 +51,8 @@ Deno.test("give up ends the game as an unsolved round, reveals explanations and 
     assert(app.nodes.get("#summary").textContent === app.run("currentCase.summary"), "Explanation missing");
     click(app, "#give-up-button"); click(app, "#reveal-button"); guess(app, app.run("currentCase.diagnosis")); app.run("finish(false)");
     assert(app.run("getStats().played===5 && getStats().solved===3"), "Repeated actions recounted round");
-    if (mode === "daily") { assert(app.nodes.get("#review-next").disabled && app.nodes.get("#new-case-button").disabled, "Daily next case not disabled"); continue; }
+    if (mode === "daily") { assert(!app.nodes.get("#review-next").disabled && app.nodes.get("#new-case-button").disabled && app.nodes.get("#review-next-label").textContent === "Luyện tập thêm", "Daily result should offer practice, not a next case");
+      click(app, "#review-next"); assert(app.run("mode") === "practice", "Daily result button did not open practice"); continue; }
     click(app, "#review-next");
     assert(app.run("!finished && !gaveUp && revealed===1 && attempts.length===0"), "Next round retained give-up state");
     assert(!app.nodes.get("#give-up-button").disabled, "Give up disabled in new round");

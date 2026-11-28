@@ -20,7 +20,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;700;900&display=swap" rel="stylesheet" />
     <link rel="icon" href="assets/logo.svg?v=55130148bcd7" type="image/svg+xml" />
-    <link rel="stylesheet" href="styles.css?v=4f05579bc190" />
+    <link rel="stylesheet" href="styles.css?v=fdec77a90767" />
   </head>
   <body>
     <svg class="icon-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -62,9 +62,9 @@
             <div class="sr-only" id="clue-steps" aria-hidden="true"></div>
             <progress class="sr-only" id="clue-progress" value="1" max="6" aria-label="Số dữ kiện đã mở">1 / 6</progress>
             <p class="case-prompt">Chẩn đoán ca bệnh</p>
-            <ol class="clue-list" id="clue-list"></ol>
+            <ol class="clue-list" id="clue-list"><li class="clue-loading" role="status">Đang tải ca bệnh…</li></ol>
             <div class="clue-actions">
-              <button class="reveal-button" type="button" id="reveal-button"><svg class="icon" aria-hidden="true"><use href="#i-plus" /></svg><span>Mở dữ kiện</span><span class="reveal-cost">(tốn 1 lượt)</span></button>
+              <button class="reveal-button" type="button" id="reveal-button"><svg class="icon" aria-hidden="true"><use href="#i-plus" /></svg><span>Mở dữ kiện</span><span class="reveal-cost">mất 1 lượt đoán</span></button>
               <button class="give-up-button" type="button" id="give-up-button">Bỏ cuộc</button>
             </div>
             <form class="guess-form" id="guess-form" autocomplete="off">
@@ -78,13 +78,13 @@
               <div class="guesses-head"><h3 id="history-title">Lượt đoán</h3><span id="history-count" class="sr-only">0 / 6</span></div>
               <ul class="history" id="history"></ul>
             </section>
-            <div class="case-bottom"><span id="round-status">Đáp án sẽ mở khi ca kết thúc</span><button class="text-button stats-button" type="button" id="stats-button" data-open="result-card"><svg class="icon" aria-hidden="true"><use href="#i-chart" /></svg><span class="when-active">Xem thống kê</span><span class="when-done">Xem kết quả</span></button><button class="text-button" type="button" id="new-case-button"><svg class="icon" aria-hidden="true"><use href="#i-shuffle" /></svg>Ca khác</button></div>
+            <div class="case-bottom"><span id="round-status"></span><button class="text-button stats-button" type="button" id="stats-button" data-open="result-card"><svg class="icon" aria-hidden="true"><use href="#i-chart" /></svg><span class="when-active">Xem thống kê</span><span class="when-done">Xem kết quả</span></button><button class="text-button" type="button" id="new-case-button"><svg class="icon" aria-hidden="true"><use href="#i-shuffle" /></svg>Ca khác</button></div>
           </article>
         </div>
 
       </main>
 
-      <footer class="notes" aria-label="Ghi chú giáo dục"><p>chanle chỉ phục vụ mục đích giải trí và luyện phản xạ học tập, không dùng để chẩn đoán, tư vấn hay điều trị người bệnh thật. Nội dung dựa trên các nguồn y khoa công khai và được nhân sự y tế kiểm duyệt. Miễn phí cho học tập, không dùng cho mục đích thương mại (CC BY-NC 4.0).</p><span class="footer-brand">chanle</span></footer>
+      <footer class="notes" aria-label="Ghi chú giáo dục"><p>Chỉ dùng để học và giải trí, không dùng để chẩn đoán hay điều trị người bệnh thật. Nguồn y khoa công khai, đã được nhân sự y tế kiểm duyệt. Miễn phí cho học tập, không thương mại (CC BY-NC 4.0).</p><span class="footer-brand">chanle</span></footer>
       <dialog id="settings" aria-labelledby="settings-title"><div class="modal"><button class="close" type="button" data-close="settings" aria-label="Đóng"><svg class="icon" aria-hidden="true"><use href="#i-close" /></svg></button><h2 id="settings-title">Cài đặt</h2>
         <label class="select-field" for="difficulty-select"><span class="field-label">Độ khó</span><span class="select-wrap"><select id="difficulty-select" name="difficulty"><option value="easy">Dễ</option><option value="hard">Khó</option></select><svg class="icon" aria-hidden="true"><use href="#i-chevron" /></svg></span></label>
         <label class="select-field" for="category-select"><span class="field-label">Chuyên khoa</span><span class="select-wrap"><select id="category-select" aria-describedby="category-note"><option value="all">Tất cả chuyên khoa</option></select><svg class="icon" aria-hidden="true"><use href="#i-chevron" /></svg></span></label>
@@ -103,12 +103,13 @@
             <h2 id="session-title">Thống kê</h2>
             <dl class="stats"><div><dt>Ca đúng liên tiếp</dt><dd id="streak">0</dd></div><div><dt>Đã chơi</dt><dd id="played">0</dd></div><div><dt>Trả lời đúng</dt><dd id="solved">0</dd></div><div><dt>Tỉ lệ đúng</dt><dd id="accuracy">—</dd></div></dl>
           </section>
-          <div class="result-footer card-footer"><button class="primary-button" type="button" id="review-next">Ca tiếp theo<svg class="icon" aria-hidden="true"><use href="#i-arrow" /></svg></button></div>
+          <div class="result-footer card-footer"><button class="primary-button" type="button" id="review-next"><span id="review-next-label">Ca tiếp theo</span><svg class="icon" aria-hidden="true"><use href="#i-arrow" /></svg></button></div>
         </div>
       </dialog>
     </div>
 
+    <dialog id="welcome" aria-labelledby="welcome-title"><div class="modal"><h2 id="welcome-title">Chào mừng bạn đến với chanle</h2><p>Mỗi ca bệnh mở đầu bằng một dữ kiện lâm sàng. Việc của bạn là tìm ra chẩn đoán.</p><p>Bạn có 6 lượt đoán. Mỗi lần đoán sai hoặc bấm “Mở dữ kiện” sẽ mất 1 lượt và hiện thêm một dữ kiện mới. Hãy cố đoán trúng với càng ít dữ kiện càng tốt.</p><p>Bạn có thể nhập tên bệnh hoặc mã ICD, gõ không dấu cũng được. Ngày nào cũng có ca mới; muốn chơi thêm thì vào “Luyện tập”.</p><p><button class="primary-button" type="button" id="welcome-start" data-close="welcome">Bắt đầu chơi</button></p></div></dialog>
     <dialog id="help" aria-labelledby="help-title"><div class="modal"><button class="close" type="button" data-close="help" aria-label="Đóng"><svg class="icon" aria-hidden="true"><use href="#i-close" /></svg></button><h2 id="help-title">Cách chơi</h2><p id="play-tip">Bạn có thể nhập tên bệnh hoặc mã ICD. Không cần gõ đúng dấu tiếng Việt.</p><p>Mỗi ca bắt đầu với một dữ kiện và 6 lượt đoán. Mỗi lần đoán sai hoặc bấm “Mở dữ kiện”, bạn sẽ được xem dữ kiện tiếp theo. Bấm “Bỏ cuộc” để kết thúc ca và xem đáp án cùng giải thích.</p><p>Mọi độ khó đều có gợi ý tên bệnh, 6 dữ kiện và 6 lượt đoán. Dễ ưu tiên kiến thức thường gặp, Khó ưu tiên bệnh hiếm hoặc kiến thức chuyên sâu. Các bệnh vẫn có thể xuất hiện ở mọi mức, với tần suất khác nhau.</p><p>Chọn chuyên khoa để bắt đầu luyện tập trong nhóm đó. Một bệnh có thể thuộc nhiều nhóm. Ca hằng ngày được chọn từ toàn bộ ngân hàng, với ca riêng cho mỗi độ khó. Luyện tập tránh lặp lại các ca vừa chơi.</p></div></dialog>
-    <script src="app.js?v=0e0a957c5f79" defer></script>
+    <script src="app.js?v=d257bd0c3cb2" defer></script>
   </body>
 </html>
