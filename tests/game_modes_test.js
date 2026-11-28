@@ -53,7 +53,7 @@ Deno.test("all configured answers are accepted at every difficulty", () => {
       currentCase = item;
       return Object.keys(DIFFICULTY_LABELS).every((level) => {
         difficulty = level;
-        return [item.diagnosis,item.icdCode,...item.aliases].every((answer) => isCorrect(answer.normalize("NFD")));
+        return acceptedAnswers(item).every((answer) => isCorrect(answer.normalize("NFD")));
       });
     });
   })`),"Answer grading differs between modes");

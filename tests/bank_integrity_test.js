@@ -17,7 +17,7 @@ Deno.test("bank contains unique diagnoses and unambiguous accepted answers", () 
   assert(run(`new Set(CASES.map(item=>normalize(item.diagnosis))).size === CASES.length`), "Repeated diagnosis");
   assert(run(`(() => {
     const owners = new Map();
-    for (const item of CASES) for (const answer of [item.diagnosis,item.icdCode,...item.aliases]) {
+    for (const item of CASES) for (const answer of acceptedAnswers(item)) {
       const key=normalize(answer);
       if (owners.has(key) && owners.get(key)!==item.id) return false;
       owners.set(key,item.id);
@@ -46,7 +46,6 @@ Deno.test("cross-case diagnosis, alias and ICD collisions fail in either row ord
     }
   }
   const pairs=[
-    [rows[0],{...rows[1],icd_code:rows[0].icd_code}],
     [{...rows[0],aliases:rows[1].icd_code},rows[1]],
     [{...rows[0],aliases:"Shared classroom synonym"},{...rows[1],aliases:"SHARED — CLASSROOM SYNONYM"}],
     [{...rows[0],aliases:rows[1].diagnosis},rows[1]],
@@ -58,6 +57,24 @@ Deno.test("cross-case diagnosis, alias and ICD collisions fail in either row ord
   // Redundant spellings within one condition do not create ambiguity.
   context.goodRows=[{...rows[0],aliases:variants(rows[0].diagnosis).join("|")}];
   run("validateCaseRows(goodRows)");
+});
+
+Deno.test("cases may share an ICD code, which then grades as neither case's answer", () => {
+  const {rows,run,context} = loadApp();
+  const shared={...rows[1],icd_code:rows[0].icd_code};
+  for (const pair of [[rows[0],shared],[shared,rows[0]]]) {
+    context.goodRows=pair;
+    run("validateCaseRows(goodRows)");
+  }
+  const code=run(`(() => { const c=CASES.find((x)=>CASES.filter((y)=>y.icdCode===x.icdCode).length>1); return c?.icdCode; })()`);
+  assert(code, "Expected the bank to hold a shared ICD code");
+  assert(run(`CASES.filter((x)=>x.icdCode===${JSON.stringify(code)}).every((x)=>{
+    currentCase=x;
+    return !isCorrect(x.icdCode) && isCorrect(x.diagnosis) && !acceptedAnswers(x).includes(x.icdCode);
+  })`), "A shared ICD code was accepted");
+  run("hydrateDiagnosisList()");
+  assert(run(`!allowedGuessKeys.has(normalize(${JSON.stringify(code)})) &&
+    !suggestionNames.some((entry)=>entry.key===normalize(${JSON.stringify(code)}))`), "A shared ICD code is offered as a guess");
 });
 
 Deno.test("all six treatment positions reject diagnosis, English, eponym, short alias and code giveaways", () => {

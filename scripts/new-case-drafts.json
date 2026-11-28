@@ -1,0 +1,1294 @@
+{
+  "VN-MED-0151": {
+    "title": "Khó thở khi gắng sức ở người uống rượu nhiều năm",
+    "summary": "Khó thở gắng sức, phù ngoại biên, tĩnh mạch cổ nổi, bóng tim to và thất trái giãn hình cầu với phân suất tống máu giảm phù hợp bệnh cơ tim giãn.",
+    "categoryIds": [
+      "cardiology"
+    ],
+    "hardness": 3
+  },
+  "VN-MED-0152": {
+    "title": "Sụt cân, sốt và hạch to nhiều nơi ở người trung niên",
+    "summary": "Hạch cổ và nách không đau, lách to, hạch trung thất và ổ bụng tăng chuyển hóa FDG, sinh thiết hạch thấy tế bào ác tính xâm nhập vỏ hạch phù hợp u lympho không Hodgkin.",
+    "categoryIds": [
+      "hematology_oncology"
+    ],
+    "hardness": 3
+  },
+  "VN-MED-0153": {
+    "title": "Đau lưng kéo dài và nhiễm khuẩn tái phát ở người cao tuổi",
+    "summary": "Đau lưng, nhiễm khuẩn tái diễn, thiếu máu, protein M huyết thanh, tổn thương xương đục lỗ và tăng tương bào tủy phù hợp đa u tủy xương.",
+    "categoryIds": [
+      "hematology_oncology"
+    ],
+    "hardness": 3
+  },
+  "VN-MED-0154": {
+    "title": "Vàng da và thiếu máu cấp ở bé trai sau khi ăn đậu",
+    "summary": "Thiếu máu tan máu cấp kèm vàng da sau khi ăn đậu tằm, hồng cầu bị cắn trên phết máu và xét nghiệm hoạt tính enzym xác nhận phù hợp thiếu enzym G6PD.",
+    "categoryIds": [
+      "hematology_oncology",
+      "pediatrics"
+    ],
+    "hardness": 3
+  },
+  "VN-MED-0155": {
+    "title": "Đau bụng và ra huyết âm đạo ở thai phụ 8 tuần",
+    "summary": "Đau bụng từng cơn, ra huyết nhiều lẫn máu cục, cổ tử cung xóa mỏng hé mở và không có hoạt động tim thai trên siêu âm phù hợp sảy thai.",
+    "categoryIds": [
+      "obgyn"
+    ],
+    "hardness": 2
+  },
+  "VN-MED-0156": {
+    "title": "Đau bụng từng cơn ở thai phụ song thai 30 tuần",
+    "summary": "Cơn co tử cung, cổ tử cung ngắn rồi mở, thấy màng ối khi thai 30 tuần phù hợp dọa đẻ non và đẻ non.",
+    "categoryIds": [
+      "obgyn"
+    ],
+    "hardness": 2
+  },
+  "VN-MED-0157": {
+    "title": "Sốt và sản dịch hôi sau mổ lấy thai",
+    "summary": "Sốt kéo dài, đau bụng dưới, sản dịch hôi lẫn mủ và tử cung co hồi chậm sau mổ lấy thai phù hợp nhiễm khuẩn hậu sản.",
+    "categoryIds": [
+      "obgyn",
+      "infectious"
+    ],
+    "hardness": 3
+  },
+  "VN-MED-0158": {
+    "title": "Đau bụng dưới sau kỳ kinh ở người có bạn tình mới",
+    "summary": "Đau hạ vị hai bên sau hành kinh, dịch mủ nhày từ cổ tử cung, vòi tử cung dày chứa dịch và sung huyết trên siêu âm phù hợp viêm vùng chậu.",
+    "categoryIds": [
+      "obgyn",
+      "infectious"
+    ],
+    "hardness": 3
+  },
+  "VN-MED-0159": {
+    "title": "Rong kinh kéo dài và trằn nặng vùng chậu ở phụ nữ 42 tuổi",
+    "summary": "Kinh nhiều kéo dài, ra máu giữa chu kỳ, tử cung to bờ không đều và khối giới hạn rõ có mạch máu viền quanh trên Doppler phù hợp u xơ tử cung.",
+    "categoryIds": [
+      "obgyn"
+    ],
+    "hardness": 2
+  },
+  "VN-MED-0160": {
+    "title": "Bụng chướng to và sụt cân ở phụ nữ mãn kinh",
+    "summary": "Chướng bụng, cổ trướng, khối phần phụ chắc cố định, khối hỗn hợp đặc – nang trên siêu âm và CA 125 tăng cao phù hợp ung thư buồng trứng.",
+    "categoryIds": [
+      "obgyn",
+      "hematology_oncology"
+    ],
+    "hardness": 3
+  },
+  "VN-MED-0161": {
+    "title": "Kinh thưa, mụn trứng cá và rậm lông ở phụ nữ trẻ",
+    "summary": "Kinh thưa không đều, mụn, rậm lông, rụng tóc kiểu nam, testosterone tăng nhẹ và đã loại trừ các nguyên nhân khác phù hợp hội chứng buồng trứng đa nang.",
+    "categoryIds": [
+      "obgyn",
+      "endocrine"
+    ],
+    "hardness": 2
+  },
+  "VN-MED-0162": {
+    "title": "Đau bụng kinh nhiều năm kèm đau khi giao hợp",
+    "summary": "Đau bụng kinh, đau khi giao hợp và khi đi tiêu lúc hành kinh, nốt ở vách âm đạo – trực tràng và tổn thương đỏ, đen, trắng khi nội soi ổ bụng phù hợp lạc nội mạc tử cung.",
+    "categoryIds": [
+      "obgyn"
+    ],
+    "hardness": 3
+  },
+  "VN-MED-0163": {
+    "title": "Đau háng và không nhấc được chân sau khi té ở người cao tuổi",
+    "summary": "Đau háng sau ngã, không nhấc được gót chân, chân ngắn xoay ngoài và X-quang gián đoạn vỏ xương dưới chỏm phù hợp gãy cổ xương đùi.",
+    "categoryIds": [
+      "musculoskeletal_rheumatology",
+      "emergency"
+    ],
+    "hardness": 2
+  },
+  "VN-MED-0164": {
+    "title": "Sưng nề lan nhanh và chảy máu sau khi bị cắn ở tay",
+    "summary": "Hai dấu răng ở mu bàn tay, sưng nề lan lên gốc chi, xuất huyết dưới da, chảy máu chân răng và rối loạn đông máu phù hợp rắn độc cắn.",
+    "categoryIds": [
+      "emergency"
+    ],
+    "hardness": 2
+  },
+  "VN-MED-0165": {
+    "title": "Nôn, chảy dãi và đồng tử co nhỏ ở bệnh nhân cấp cứu",
+    "summary": "Nôn, tiêu chảy, tăng tiết, đồng tử co nhỏ, hơi thở mùi tỏi, rung giật bó cơ và vỏ chai thuốc trừ sâu bên cạnh phù hợp ngộ độc phospho hữu cơ.",
+    "categoryIds": [
+      "emergency"
+    ],
+    "hardness": 2
+  },
+  "VN-MED-0166": {
+    "title": "Loét miệng họng rồi suy thận ở bệnh nhân nữ trẻ",
+    "summary": "Nôn, đau họng, loét niêm mạc miệng họng, suy thận cấp trong những ngày sau, tiền sử uống thuốc diệt cỏ và test dithionite nước tiểu xanh lam phù hợp ngộ độc paraquat.",
+    "categoryIds": [
+      "emergency"
+    ],
+    "hardness": 3
+  },
+  "VN-MED-0167": {
+    "title": "Mề đay và phù nề nhiều nơi ở trẻ sau khi chơi ngoài vườn",
+    "summary": "Đau rát nhiều chỗ, mề đay, nôn, phù nề cánh tay, giảm tiểu cầu sau khi phá tổ ong phù hợp ong đốt.",
+    "categoryIds": [
+      "emergency"
+    ],
+    "hardness": 3
+  },
+  "VN-MED-0168": {
+    "title": "Kích thích, đi loạng choạng rồi lơ mơ sau buổi tiệc ở thanh niên",
+    "summary": "Nói nhiều rồi kích thích, đi loạng choạng, nôn, ý thức lơ mơ và giảm phản xạ sau khi uống nhanh nhiều đồ uống có cồn phù hợp ngộ độc rượu cấp.",
+    "categoryIds": [
+      "emergency",
+      "psychiatry"
+    ],
+    "hardness": 2
+  },
+  "VN-MED-0169": {
+    "title": "Đau đầu, chóng mặt ở cả gia đình vào một sáng mùa đông",
+    "summary": "Cả nhà đau đầu, chóng mặt, buồn nôn sau đêm sưởi bằng bếp than trong phòng kín, SpO2 vẫn cao và HbCO tăng phù hợp ngộ độc carbon monoxide.",
+    "categoryIds": [
+      "emergency"
+    ],
+    "hardness": 3
+  },
+  "VN-MED-0170": {
+    "title": "Buồn nôn và đau hạ sườn phải ở sinh viên nữ sau một ngày",
+    "summary": "Buồn nôn, đau hạ sườn phải, INR tăng và bilirubin tăng sau khi uống một lần 20 viên 500 mg ở người nặng 50 kg phù hợp ngộ độc paracetamol.",
+    "categoryIds": [
+      "emergency",
+      "gastroenterology"
+    ],
+    "hardness": 2
+  },
+  "VN-MED-0171": {
+    "title": "Lơ mơ, thở chậm và đồng tử co nhỏ ở thanh niên",
+    "summary": "Hôn mê dần, thở chậm nông, tím tái, đồng tử co nhỏ và 6-MAM trong nước tiểu phù hợp ngộ độc opioid.",
+    "categoryIds": [
+      "emergency"
+    ],
+    "hardness": 2
+  },
+  "VN-MED-0172": {
+    "title": "Nhìn đôi và yếu cơ lan dần sau đau bụng, hai vợ chồng cùng bệnh",
+    "summary": "Nôn, đau bụng, khô miệng, nhìn đôi, sụp mi và yếu cơ đối xứng lan từ mặt xuống chi ở hai vợ chồng phù hợp ngộ độc botulinum.",
+    "categoryIds": [
+      "emergency",
+      "neurology"
+    ],
+    "hardness": 4
+  },
+  "VN-MED-0173": {
+    "title": "Tê quanh miệng sau bữa hải sản ở ngư dân",
+    "summary": "Tê quanh miệng lan ra mặt và đầu chi, tăng tiết nước bọt, thất điều sau ăn hải sản và phát hiện tetrodotoxin phù hợp ngộ độc cá nóc.",
+    "categoryIds": [
+      "emergency",
+      "neurology"
+    ],
+    "hardness": 3
+  },
+  "VN-MED-0174": {
+    "title": "Hạch cổ to không đau kéo dài nhiều tháng",
+    "summary": "Hạch dọc cơ ức đòn chũm chắc, không đau, về sau dính nhau và nhuyễn hóa, tế bào học thấy hoại tử bã đậu phù hợp lao hạch.",
+    "categoryIds": [
+      "infectious"
+    ],
+    "hardness": 3
+  },
+  "VN-MED-0175": {
+    "title": "Đau ngực, sốt và khó thở tăng dần ở thanh niên",
+    "summary": "Đau ngực, sốt, ho khan, hội chứng ba giảm bên phải, dịch màng phổi vàng chanh ưu thế lympho và nuôi cấy mọc vi khuẩn lao phù hợp lao màng phổi.",
+    "categoryIds": [
+      "infectious",
+      "respiratory"
+    ],
+    "hardness": 2
+  },
+  "VN-MED-0176": {
+    "title": "Đau thắt lưng âm ỉ tăng về đêm kèm sụt cân",
+    "summary": "Đau thắt lưng tăng về đêm, hủy xương, hẹp khe đĩa L3–L4, thân đốt sống hình chêm và ổ áp xe lạnh ở người từng mắc lao phổi phù hợp lao cột sống.",
+    "categoryIds": [
+      "infectious",
+      "musculoskeletal_rheumatology"
+    ],
+    "hardness": 4
+  },
+  "VN-MED-0177": {
+    "title": "Sốt kéo dài về chiều ở người nhiễm HIV",
+    "summary": "Sốt về chiều tối, sụt cân, nhiều nốt mờ đều khắp hai phổi và củ lao hắc mạc ở người nhiễm HIV phù hợp lao kê.",
+    "categoryIds": [
+      "infectious",
+      "respiratory"
+    ],
+    "hardness": 3
+  },
+  "VN-MED-0178": {
+    "title": "Sốt và sẩn ở mặt, cổ ở người nhiễm HIV tiến triển",
+    "summary": "Sốt, gan lách to, sẩn lõm trung tâm ở mặt và cổ, tế bào nấm men chia vách ngang trong đại thực bào trên sinh thiết da ở người nhiễm HIV phù hợp bệnh do Talaromyces marneffei.",
+    "categoryIds": [
+      "infectious",
+      "dermatology"
+    ],
+    "hardness": 4
+  },
+  "VN-MED-0179": {
+    "title": "Đau đầu và lú lẫn dần ở bệnh nhân AIDS",
+    "summary": "Đau đầu, lú lẫn, liệt vận nhãn, dịch não tủy biến đổi nhẹ và nấm men có vỏ nảy chồi trên nhuộm mực tàu ở người AIDS phù hợp viêm màng não do Cryptococcus.",
+    "categoryIds": [
+      "infectious",
+      "neurology"
+    ],
+    "hardness": 3
+  },
+  "VN-MED-0180": {
+    "title": "Sốt, ho khan và khó thở tăng dần ở người nhiễm HIV",
+    "summary": "Ho khan, khó thở, CD4+ 85/microL, ran nổ lan tỏa, thâm nhiễm quanh rốn phổi hai bên và beta-D glucan tăng phù hợp viêm phổi do Pneumocystis.",
+    "categoryIds": [
+      "infectious",
+      "respiratory"
+    ],
+    "hardness": 3
+  },
+  "VN-MED-0181": {
+    "title": "Tổn thương đơn độc ở dương vật sau quan hệ tình dục",
+    "summary": "Săng đơn độc ở dương vật, huyết thanh không đặc hiệu và đặc hiệu dương tính, soi nền tối thấy xoắn khuẩn phù hợp giang mai.",
+    "categoryIds": [
+      "dermatology",
+      "infectious"
+    ],
+    "hardness": 2
+  },
+  "VN-MED-0182": {
+    "title": "Tiểu buốt và chảy mủ niệu đạo ở nam thanh niên",
+    "summary": "Tiểu buốt, dịch mủ niệu đạo, song cầu Gram âm trong tế bào và nuôi cấy Thayer-Martin dương tính phù hợp lậu.",
+    "categoryIds": [
+      "infectious",
+      "dermatology"
+    ],
+    "hardness": 2
+  },
+  "VN-MED-0183": {
+    "title": "Vàng mắt và tiểu sẫm màu sau vài ngày mệt mỏi ở nam thanh niên",
+    "summary": "Mệt mỏi, chán ăn, vàng mắt, tiểu sẫm màu sau khi xăm hình, AST và ALT tăng trên 5 lần, HBsAg và anti-HBc IgM dương tính phù hợp viêm gan B cấp.",
+    "categoryIds": [
+      "gastroenterology",
+      "infectious"
+    ],
+    "hardness": 2
+  },
+  "VN-MED-0184": {
+    "title": "Cẳng chân đỏ, sưng và đau ở người bị nấm bàn chân",
+    "summary": "Cẳng chân một bên đỏ, ấm, phù nề, da sần như vỏ cam, ranh giới không rõ, tổn thương nấm kẽ ngón và tăng bạch cầu phù hợp viêm mô tế bào.",
+    "categoryIds": [
+      "dermatology",
+      "infectious"
+    ],
+    "hardness": 1
+  },
+  "VN-MED-0185": {
+    "title": "Đau dữ dội không tương xứng ở cẳng chân sau một vết trầy",
+    "summary": "Đau không tương xứng với tổn thương da, da chuyển nhanh từ đỏ sang tím rồi hoại thư mất cảm giác và nuôi cấy mọc liên cầu nhóm A phù hợp viêm cân mạc hoại tử.",
+    "categoryIds": [
+      "infectious",
+      "emergency"
+    ],
+    "hardness": 4
+  },
+  "VN-MED-0186": {
+    "title": "Nôn ra máu đột ngột ở bệnh nhân xơ gan",
+    "summary": "Nôn máu đỏ tươi lẫn máu cục không đau, sốc, nội soi không có ổ loét và thấy tia máu phụt từ búi tĩnh mạch thực quản đoạn xa phù hợp xuất huyết do vỡ giãn tĩnh mạch thực quản.",
+    "categoryIds": [
+      "gastroenterology",
+      "emergency"
+    ],
+    "hardness": 2
+  },
+  "VN-MED-0187": {
+    "title": "Đau bụng dữ dội đột ngột lan khắp bụng ở người dùng thuốc giảm đau",
+    "summary": "Đau thượng vị đột ngột lan khắp bụng và hai vai, bụng cứng như gỗ, mất vùng đục trước gan và khí tự do dưới cơ hoành ở người dùng NSAID phù hợp thủng ổ loét dạ dày tá tràng.",
+    "categoryIds": [
+      "gastroenterology",
+      "emergency"
+    ],
+    "hardness": 2
+  },
+  "VN-MED-0188": {
+    "title": "Khó tiêu nhẹ kéo dài ở phụ nữ trẻ",
+    "summary": "Khó tiêu nhẹ, niêm mạc đỏ sẫm trên nội soi, test urease nhanh dương tính và vi khuẩn hình xoắn ốc trên mô học phù hợp viêm dạ dày do Helicobacter pylori.",
+    "categoryIds": [
+      "gastroenterology"
+    ],
+    "hardness": 2
+  },
+  "VN-MED-0189": {
+    "title": "Cơn đau quặn hạ sườn phải sau bữa ăn nhiều mỡ",
+    "summary": "Đau quặn hạ sườn phải sau bữa nhiều mỡ, lan lên vai phải, X-quang thấy sỏi cản quang và siêu âm thấy sỏi trong túi mật phù hợp sỏi túi mật.",
+    "categoryIds": [
+      "gastroenterology"
+    ],
+    "hardness": 1
+  },
+  "VN-MED-0190": {
+    "title": "Sốt rét run, đau bụng và vàng da ở người 62 tuổi",
+    "summary": "Sốt rét run, đau bụng, vàng da, gan to đau, AST và ALT khoảng 900 IU/L và CT thấy giãn đường mật do sỏi gây tắc phù hợp viêm đường mật cấp.",
+    "categoryIds": [
+      "gastroenterology",
+      "infectious"
+    ],
+    "hardness": 2
+  },
+  "VN-MED-0191": {
+    "title": "Khối ở cổ trước phát hiện tình cờ trên CT",
+    "summary": "Nhân đơn độc ở thùy trái phát hiện tình cờ, TSH thấp và xạ hình tăng bắt xạ khu trú (nhân nóng) ở người sống vùng thiếu iod phù hợp bướu nhân tuyến giáp.",
+    "categoryIds": [
+      "endocrine"
+    ],
+    "hardness": 3
+  },
+  "VN-MED-0192": {
+    "title": "Vã mồ hôi và lú lẫn đột ngột ở người đái tháo đường",
+    "summary": "Vã mồ hôi, hồi hộp, run, lú lẫn và nói khó ở người tiêm insulin rồi bỏ bữa ăn phù hợp hạ đường huyết.",
+    "categoryIds": [
+      "endocrine",
+      "emergency"
+    ],
+    "hardness": 1
+  },
+  "VN-MED-0193": {
+    "title": "Lơ mơ và mất nước ở người đái tháo đường cao tuổi sau viêm phổi",
+    "summary": "Lơ mơ, mất nước, glucose máu 41,2 mmol/L và không có ceton niệu ở người đái tháo đường típ 2 sau viêm phổi phù hợp tăng áp lực thẩm thấu do đái tháo đường.",
+    "categoryIds": [
+      "endocrine",
+      "emergency"
+    ],
+    "hardness": 3
+  },
+  "VN-MED-0194": {
+    "title": "Vết loét không đau ở lòng bàn chân của người làm ruộng",
+    "summary": "Vết loét lòng bàn chân ngay chỗ biến dạng xương, mất cảm giác bảo vệ ở người đái tháo đường hay đi chân trần phù hợp bàn chân đái tháo đường.",
+    "categoryIds": [
+      "endocrine"
+    ],
+    "hardness": 2
+  },
+  "VN-MED-0195": {
+    "title": "Đau rát như bỏng ở hai bàn chân khiến mất ngủ",
+    "summary": "Đau rát hai bàn chân về đêm, rối loạn cảm giác kiểu đi tất, giảm phản xạ gân gót và không cảm nhận sợi monofilament 10 g ở người đái tháo đường phù hợp bệnh thần kinh ngoại biên do đái tháo đường.",
+    "categoryIds": [
+      "neurology",
+      "endocrine"
+    ],
+    "hardness": 2
+  },
+  "VN-MED-0196": {
+    "title": "Yếu tay phải thoáng qua rồi hồi phục ở người tăng huyết áp",
+    "summary": "Yếu tay phải kéo dài khoảng 15 phút rồi hồi phục hoàn toàn, hẹp động mạch cảnh trái và MRI DWI không thấy nhồi máu cấp phù hợp cơn thiếu máu não thoáng qua.",
+    "categoryIds": [
+      "neurology",
+      "emergency"
+    ],
+    "hardness": 2
+  },
+  "VN-MED-0197": {
+    "title": "Hay quên và xấu đi từng bậc ở người tăng huyết áp",
+    "summary": "Suy giảm trí nhớ tiến triển từng bậc, yếu nhẹ nửa người trái, cần người giúp quản lý tiền thuốc và nhồi máu não đa ổ trên MRI phù hợp sa sút trí tuệ mạch máu.",
+    "categoryIds": [
+      "neurology",
+      "psychiatry"
+    ],
+    "hardness": 3
+  },
+  "VN-MED-0198": {
+    "title": "Đau thắt ngực lúc nghỉ ngày càng nặng ở người 60 tuổi",
+    "summary": "Đau thắt ngực lúc nghỉ tăng dần về mức độ và thời gian, ST chênh xuống thoáng qua và chất chỉ điểm sinh học cơ tim không đổi phù hợp đau thắt ngực không ổn định.",
+    "categoryIds": [
+      "cardiology",
+      "emergency"
+    ],
+    "hardness": 2
+  },
+  "VN-MED-0199": {
+    "title": "Khó thở tăng dần và gan to ở người có bệnh phổi mạn",
+    "summary": "Khó thở tăng dần, gan to đau, phản hồi gan – tĩnh mạch cổ dương tính, T2 phổi mạnh, trục phải và dày thất phải ở người có bệnh phổi tắc nghẽn mạn tính phù hợp tâm phế mạn.",
+    "categoryIds": [
+      "cardiology",
+      "respiratory"
+    ],
+    "hardness": 3
+  },
+  "VN-MED-0200": {
+    "title": "Khó thở gắng sức và ngất ở phụ nữ 32 tuổi",
+    "summary": "Khó thở gắng sức tăng dần, ngất khi gắng sức, T2 phổi mạnh, tiếng thổi hở van động mạch phổi và thông tim phải xác nhận phù hợp tăng áp động mạch phổi.",
+    "categoryIds": [
+      "cardiology",
+      "respiratory"
+    ],
+    "hardness": 4
+  },
+  "VN-MED-0201": {
+    "title": "Khó thở nằm và mạch nảy mạnh xẹp nhanh ở người 62 tuổi",
+    "summary": "Khó thở khi gắng sức và khi nằm, hiệu áp rộng, mạch nảy mạnh xẹp nhanh, thổi tâm trương giảm dần ở bờ trái xương ức và dòng phụt ngược tâm trương rộng trên Doppler phù hợp hở van động mạch chủ.",
+    "categoryIds": [
+      "cardiology"
+    ],
+    "hardness": 2
+  },
+  "VN-MED-0202": {
+    "title": "Trẻ 7 tuổi hay mệt với T2 tách đôi cố định",
+    "summary": "Mệt và khó thở khi gắng sức, thổi tâm thu ở ổ van động mạch phổi, bloc nhánh phải không hoàn toàn, T2 tách đôi rộng cố định và lỗ khuyết vách liên nhĩ shunt trái sang phải phù hợp thông liên nhĩ.",
+    "categoryIds": [
+      "cardiology",
+      "pediatrics"
+    ],
+    "hardness": 2
+  },
+  "VN-MED-0203": {
+    "title": "Trẻ 3 tuổi ho sặc sụa rồi tím tái khi đang ăn",
+    "summary": "Hội chứng xâm nhập với ho sặc, tím tái khi ăn, sau đó ho rũ rượi, khó thở thanh quản, hình cản quang trong khí quản và vật lạ thấy khi nội soi phù hợp dị vật đường thở.",
+    "categoryIds": [
+      "eye_ent",
+      "pediatrics",
+      "emergency"
+    ],
+    "hardness": 1
+  },
+  "VN-MED-0204": {
+    "title": "Trẻ sơ sinh phải bóp bóng sau cuộc đẻ có rau bong non",
+    "summary": "Cuộc đẻ có rau bong non, phải hỗ trợ hô hấp, Apgar 10 phút 4 điểm, li bì, pH máu cuống rốn 6,88 và co giật trong 6 giờ đầu phù hợp ngạt chu sinh.",
+    "categoryIds": [
+      "pediatrics",
+      "obgyn"
+    ],
+    "hardness": 2
+  },
+  "VN-MED-0205": {
+    "title": "Trẻ đẻ non bụng chướng, phân máu sau khi bắt đầu ăn sữa",
+    "summary": "Trẻ sinh non ở hồi sức sơ sinh, li bì sau khi bắt đầu ăn sữa công thức, bụng chướng đau, phân nhầy máu, quai ruột giãn cố định và hơi trong thành ruột phù hợp viêm ruột hoại tử sơ sinh.",
+    "categoryIds": [
+      "pediatrics",
+      "gastroenterology"
+    ],
+    "hardness": 2
+  },
+  "VN-MED-0206": {
+    "title": "Trẻ đẻ non nhẹ cân bú yếu và run giật chi ngày đầu",
+    "summary": "Trẻ sinh non 2100 g, bú yếu, giảm trương lực, run giật chi và glucose mao mạch lẫn tĩnh mạch thấp bất thường phù hợp hạ đường huyết sơ sinh.",
+    "categoryIds": [
+      "pediatrics",
+      "endocrine"
+    ],
+    "hardness": 2
+  },
+  "VN-MED-0207": {
+    "title": "Trẻ 7 ngày tuổi sinh ở nhà bỏ bú và co cứng toàn thân",
+    "summary": "Sinh tại nhà vùng núi, rốn bẩn hôi, bỏ bú, miệng chúm chím không há được, co cứng toàn thân ưỡn lưng và cơn co thắt khi có kích thích phù hợp uốn ván sơ sinh.",
+    "categoryIds": [
+      "pediatrics",
+      "infectious"
+    ],
+    "hardness": 2
+  },
+  "VN-MED-0208": {
+    "title": "Trẻ 2 tuổi khàn tiếng, ho ông ổng và thở rít về đêm",
+    "summary": "Sốt nhẹ, sổ mũi rồi đột ngột khó thở thì hít vào về đêm, khàn tiếng, ho ông ổng như chó sủa và thở rít thì hít vào phù hợp viêm thanh khí phế quản cấp.",
+    "categoryIds": [
+      "pediatrics",
+      "respiratory"
+    ],
+    "hardness": 2
+  },
+  "VN-MED-0209": {
+    "title": "Trẻ vùng cao chậm lớn, nhìn kém lúc chạng vạng",
+    "summary": "Trẻ suy dinh dưỡng ở vùng cao hay tiêu chảy và nhiễm khuẩn hô hấp, da khô dày sừng nang lông, quáng gà và vệt Bitot trên kết mạc phù hợp thiếu vitamin A.",
+    "categoryIds": [
+      "pediatrics",
+      "eye_ent"
+    ],
+    "hardness": 2
+  },
+  "VN-MED-0210": {
+    "title": "Thai 38 tuần ra dịch trong âm đạo khi chưa có cơn co",
+    "summary": "Thai đủ tháng ra dịch trong, loãng đột ngột rồi rỉ rả, chưa có cơn co tử cung, đọng dịch ở âm đạo và dịch chảy qua lỗ cổ tử cung khi ho phù hợp ối vỡ non.",
+    "categoryIds": [
+      "obgyn"
+    ],
+    "hardness": 2
+  },
+  "VN-MED-0211": {
+    "title": "Thai 34 tuần bề cao tử cung nhỏ hơn tuổi thai",
+    "summary": "Thai phụ thể trạng nhỏ, ăn thiếu chất, tăng cân ít, bề cao tử cung nhỏ so với tuổi thai và chu vi bụng cùng cân nặng thai ước tính dưới bách phân vị 10 phù hợp thai chậm tăng trưởng trong tử cung.",
+    "categoryIds": [
+      "obgyn"
+    ],
+    "hardness": 3
+  },
+  "VN-MED-0212": {
+    "title": "Sản phụ tiền sản giật đau thượng vị và tiểu cầu giảm",
+    "summary": "Sản phụ tiền sản giật đau thượng vị, hạ sườn phải, buồn nôn, tiểu cầu giảm cùng LDH tăng, haptoglobin giảm và bilirubin gián tiếp tăng do tan máu phù hợp hội chứng HELLP.",
+    "categoryIds": [
+      "obgyn"
+    ],
+    "hardness": 2
+  },
+  "VN-MED-0213": {
+    "title": "Thai 32 tuần có sẹo mổ cũ và rau bám mặt trước",
+    "summary": "Hai lần mổ lấy thai trước, rau tiền đạo bám mặt trước, nhiều hồ huyết trong bánh rau và mạch máu từ bánh rau xuyên cơ tử cung tới bàng quang phù hợp rau cài răng lược.",
+    "categoryIds": [
+      "obgyn"
+    ],
+    "hardness": 3
+  },
+  "VN-MED-0214": {
+    "title": "Đau chói đột ngột khi chuyển dạ ở sản phụ có sẹo mổ cũ",
+    "summary": "Chuyển dạ trên tử cung có sẹo mổ lấy thai, đột ngột đau chói lan khắp bụng, phản ứng thành bụng, mất ngôi thai khi thăm âm đạo và phần thai nằm ngoài tử cung phù hợp vỡ tử cung.",
+    "categoryIds": [
+      "obgyn",
+      "emergency"
+    ],
+    "hardness": 2
+  },
+  "VN-MED-0215": {
+    "title": "Thai 32 tuần ba ngày nay không thấy cử động",
+    "summary": "Mất cử động thai ba ngày, bụng không to thêm, vú tiết sữa non, bề cao tử cung giảm và không nghe cũng như không thấy hoạt động tim thai phù hợp thai chết lưu.",
+    "categoryIds": [
+      "obgyn"
+    ],
+    "hardness": 1
+  },
+  "VN-MED-0216": {
+    "title": "Thai 24 tuần mệt mỏi, da niêm nhợt",
+    "summary": "Mệt, khó thở khi gắng sức, da niêm nhợt, Hb 9,2 g/dL ở tam cá nguyệt hai, MCV 72 fL, sắt và ferritin giảm, transferrin tăng phù hợp thiếu máu thai kỳ do thiếu sắt.",
+    "categoryIds": [
+      "obgyn",
+      "hematology_oncology"
+    ],
+    "hardness": 1
+  },
+  "VN-MED-0217": {
+    "title": "Phụ nữ béo phì ra máu âm đạo sau mãn kinh 10 năm",
+    "summary": "Phụ nữ béo phì đã mãn kinh lâu ra máu đường sinh dục, soi buồng tử cung sinh thiết thấy tổn thương ác tính thể dạng nội mạc týp I Bokhman phù hợp ung thư nội mạc tử cung.",
+    "categoryIds": [
+      "obgyn",
+      "hematology_oncology"
+    ],
+    "hardness": 2
+  },
+  "VN-MED-0218": {
+    "title": "Khàn tiếng kéo dài hai tháng ở người hút thuốc nhiều",
+    "summary": "Người hút thuốc lâu năm khàn tiếng thô kéo dài, ho khạc đờm lẫn máu và khối u sùi loét ở dây thanh có sinh thiết ác tính phù hợp ung thư thanh quản.",
+    "categoryIds": [
+      "eye_ent",
+      "hematology_oncology"
+    ],
+    "hardness": 2
+  },
+  "VN-MED-0219": {
+    "title": "Vàng da tắc mật và túi mật to ở người từng nhiễm sán lá gan",
+    "summary": "Tiền sử nhiễm sán lá gan, mệt mỏi, vàng da tắc mật, túi mật to sờ được, khối u ống mật chủ trên ERCP và chải tế bào ác tính phù hợp ung thư đường mật.",
+    "categoryIds": [
+      "gastroenterology",
+      "hematology_oncology"
+    ],
+    "hardness": 3
+  },
+  "VN-MED-0220": {
+    "title": "Trẻ 3 tuổi tiêu chảy nước rồi phân nhầy máu",
+    "summary": "Trẻ sống nơi vệ sinh kém tiêu chảy nước rồi phân nhầy máu nhiều lần, đau hố chậu trái, phân nhiều hồng cầu và bạch cầu đa nhân, cấy phân mọc Shigella phù hợp lỵ trực khuẩn.",
+    "categoryIds": [
+      "infectious",
+      "pediatrics"
+    ],
+    "hardness": 2
+  },
+  "VN-MED-0221": {
+    "title": "Phân nhầy máu sau chuyến công tác uống nước bẩn",
+    "summary": "Sau chuyến đi uống nước nghi nhiễm bẩn, đau bụng, phân lỏng nhầy máu, ấn đau khung đại tràng, bạch cầu phân ít và kháng nguyên E. histolytica trong phân phù hợp lỵ amip.",
+    "categoryIds": [
+      "infectious",
+      "gastroenterology"
+    ],
+    "hardness": 2
+  },
+  "VN-MED-0222": {
+    "title": "Tiêu chảy như nước vo gạo, không đau bụng sau ăn hải sản",
+    "summary": "Tiêu chảy toàn nước đột ngột, liên tục, không đau bụng, phân trắng đục như nước vo gạo, da đầu ngón nhăn do mất nước và cấy phân mọc phẩy khuẩn O1 phù hợp bệnh tả.",
+    "categoryIds": [
+      "infectious"
+    ],
+    "hardness": 1
+  },
+  "VN-MED-0223": {
+    "title": "Nôn và đau quặn bụng vài giờ sau bữa trưa ở nhà hàng",
+    "summary": "Buồn nôn, nôn nhiều, đau quặn bụng rồi tiêu chảy chỉ vài giờ sau bữa ăn ở nhà hàng, đồng nghiệp ăn cùng có triệu chứng giống hệt phù hợp ngộ độc thực phẩm.",
+    "categoryIds": [
+      "infectious",
+      "emergency"
+    ],
+    "hardness": 1
+  },
+  "VN-MED-0224": {
+    "title": "Sinh viên ở ký túc xá sốt, đau đầu và cổ cứng",
+    "summary": "Sinh viên sống tập thể sốt, đau đầu, sợ ánh sáng, cổ cứng, lơ mơ dần và cấy dịch não tủy mọc Neisseria meningitidis phù hợp viêm màng não do não mô cầu.",
+    "categoryIds": [
+      "infectious",
+      "neurology"
+    ],
+    "hardness": 2
+  },
+  "VN-MED-0225": {
+    "title": "Sốt và suy hô hấp nhanh sau khi làm thịt gà ốm chết",
+    "summary": "Nông dân làm thịt gà ốm chết, sốt, đau cơ rồi suy hô hấp tiến triển nhanh, cúm A dương tính nhưng âm tính H1 và H3, phát hiện phân typ H5 phù hợp cúm gia cầm A/H5N1.",
+    "categoryIds": [
+      "infectious",
+      "respiratory"
+    ],
+    "hardness": 2
+  },
+  "VN-MED-0226": {
+    "title": "Co giật và thay đổi tính tình ở người sống cùng người mang sán",
+    "summary": "Thay đổi tính tình, nói ngọng, cơn co giật, sống cùng người mang sán dải, nhiều ổ vôi hóa nhỏ trên CT và nhiều kén dưới 1 cm trên MRI phù hợp ấu trùng sán lợn thần kinh.",
+    "categoryIds": [
+      "infectious",
+      "neurology"
+    ],
+    "hardness": 3
+  },
+  "VN-MED-0227": {
+    "title": "Nông dân đi chân đất sụt cân, tiêu chảy kéo dài và ban mày đay",
+    "summary": "Nông dân hay đi chân đất, sụt cân, tiêu chảy kéo dài xen táo bón, ban dạng mày đay rải rác, bạch cầu ái toan tăng và định danh giun bằng sinh học phân tử phù hợp bệnh giun lươn.",
+    "categoryIds": [
+      "infectious"
+    ],
+    "hardness": 3
+  },
+  "VN-MED-0228": {
+    "title": "Sốt từng đợt và gan to đau sau khi hay ăn gỏi rau ngổ",
+    "summary": "Hay ăn rau ngổ sống, đau tức vùng gan, sốt rét run từng đợt, gan to mềm ấn đau, bạch cầu ái toan tăng và ELISA kháng thể kháng sán dương tính phù hợp bệnh sán lá gan lớn.",
+    "categoryIds": [
+      "infectious",
+      "gastroenterology"
+    ],
+    "hardness": 2
+  },
+  "VN-MED-0229": {
+    "title": "Khối sưng ngứa di chuyển trên da ở người hay ăn gỏi cá",
+    "summary": "Hay ăn gỏi cá sống, khối sưng đỏ ngứa tự xẹp rồi nổi lại ở chỗ khác, bạch cầu ái toan tăng và ấu trùng di chuyển dưới da được gắp ra định danh phù hợp bệnh giun đầu gai.",
+    "categoryIds": [
+      "infectious",
+      "dermatology"
+    ],
+    "hardness": 3
+  },
+  "VN-MED-0230": {
+    "title": "Trẻ 3 tuổi hay ăn đất sốt kéo dài, gan lách to",
+    "summary": "Trẻ có tật ăn đất, sốt kéo dài, chán ăn, gan lách to, bạch cầu ái toan tăng rõ và EIA kháng thể kháng ấu trùng dương tính phù hợp bệnh ấu trùng giun đũa chó mèo.",
+    "categoryIds": [
+      "infectious",
+      "pediatrics"
+    ],
+    "hardness": 3
+  },
+  "VN-MED-0231": {
+    "title": "Đau đầu dữ dội, cứng gáy sau ăn rau sống và thịt tái",
+    "summary": "Đau đầu dữ dội, nôn, cứng gáy sau ăn rau sống và thịt chưa chín, bạch cầu ái toan máu tăng và dịch não tủy có 25% bạch cầu ái toan phù hợp viêm màng não tăng bạch cầu ái toan.",
+    "categoryIds": [
+      "infectious",
+      "neurology"
+    ],
+    "hardness": 3
+  },
+  "VN-MED-0232": {
+    "title": "Trẻ 8 tuổi đau sưng cứng đùi và sốt sau va đập",
+    "summary": "Sau va đập đùi, trẻ đau tăng, đùi sưng cứng như gỗ, sốt cao, bạch cầu tăng chuyển trái và chọc hút khối sưng ra mủ phù hợp viêm mủ cơ.",
+    "categoryIds": [
+      "musculoskeletal_rheumatology",
+      "infectious"
+    ],
+    "hardness": 3
+  },
+  "VN-MED-0233": {
+    "title": "Yếu tứ chi sau nhảy lặn đầu xuống hồ",
+    "summary": "Nhảy lặn đầu xuống nước, đau cột sống cổ, yếu tứ chi, mạch chậm huyết áp tụt, giảm trương lực cơ thắt hậu môn và mất cảm giác vận động dưới một mức cổ phù hợp chấn thương cột sống tủy.",
+    "categoryIds": [
+      "emergency",
+      "neurology"
+    ],
+    "hardness": 2
+  },
+  "VN-MED-0234": {
+    "title": "Đau hạ sườn trái lan lên vai sau tai nạn xe máy",
+    "summary": "Chấn thương bụng do tai nạn xe máy, đau hạ sườn trái lan vai trái, gãy xương sườn trái, dịch tự do trên E-FAST và CT xác định chảy máu từ lách phù hợp vỡ lách do chấn thương.",
+    "categoryIds": [
+      "emergency"
+    ],
+    "hardness": 1
+  },
+  "VN-MED-0235": {
+    "title": "Khó thở tăng dần sau vết thương xuyên ngực phải",
+    "summary": "Vết thương xuyên ngực phải, khó thở tăng dần, rì rào phế nang giảm, gõ đục đáy phổi, tù góc sườn hoành và ổ máu tụ trong khoang màng phổi trên CT phù hợp tràn máu màng phổi.",
+    "categoryIds": [
+      "emergency",
+      "respiratory"
+    ],
+    "hardness": 1
+  },
+  "VN-MED-0236": {
+    "title": "Thanh niên bỏ việc, mệt rã rời những ngày không dùng chất",
+    "summary": "Dùng methamphetamine nhiều và lâu hơn dự định, cố giảm không được, bỏ việc, mệt rã rời khi không dùng và khi ngừng có rối loạn khí sắc, giấc ngủ, thèm ăn và thèm chất phù hợp rối loạn sử dụng methamphetamine.",
+    "categoryIds": [
+      "psychiatry"
+    ],
+    "hardness": 3
+  },
+  "VN-MED-0237": {
+    "title": "Thanh niên 19 tuổi bỏ học vì tìm kiếm và sử dụng chất",
+    "summary": "Dùng thử theo bạn bè rồi nhiều lần cố bỏ không được, bỏ thú vui, hội chứng cai khi ngừng, thèm muốn mạnh và dung nạp chất dạng thuốc phiện phù hợp rối loạn sử dụng opioid.",
+    "categoryIds": [
+      "psychiatry"
+    ],
+    "hardness": 3
+  },
+  "VN-MED-0238": {
+    "title": "Mất ngủ, run và co giật sau khi nằm viện ở người uống rượu",
+    "summary": "Người uống rượu nhiều năm ngừng đột ngột khi nhập viện, mất ngủ, vã mồ hôi, run lưỡi run tay, mạch nhanh huyết áp tăng và co giật toàn thể khoảng 36 giờ sau ly cuối phù hợp hội chứng cai rượu.",
+    "categoryIds": [
+      "psychiatry",
+      "emergency"
+    ],
+    "hardness": 2
+  },
+  "VN-MED-0239": {
+    "title": "Cụ ông lú lẫn dao động, nặng về đêm sau mổ",
+    "summary": "Người cao tuổi sau gây mê kéo dài khởi phát cấp mất định hướng, không tập trung, hành vi sợ hãi, dao động trong ngày và nặng về đêm phù hợp sảng.",
+    "categoryIds": [
+      "psychiatry",
+      "neurology"
+    ],
+    "hardness": 2
+  },
+  "VN-MED-0240": {
+    "title": "Mẹ sau sinh bốn tuần mất ngủ, hay khóc và có ý tưởng tự sát",
+    "summary": "Bốn tuần sau sinh con đầu, mệt cực độ, mất ngủ, khóc không kiểm soát, cảm giác tội lỗi, không quan tâm em bé và ý tưởng tự sát phù hợp trầm cảm sau sinh.",
+    "categoryIds": [
+      "psychiatry",
+      "obgyn"
+    ],
+    "hardness": 2
+  },
+  "VN-MED-0241": {
+    "title": "Đau nhức, mờ mắt ở người đeo kính áp tròng khi ngủ",
+    "summary": "Đeo kính áp tròng qua đêm, đau nhức mắt, thị lực giảm còn sáng tối, cương tụ rìa, thâm nhiễm giác mạc có khuyết biểu mô bắt fluorescein bờ nham nhở phù hợp viêm loét giác mạc.",
+    "categoryIds": [
+      "eye_ent"
+    ],
+    "hardness": 2
+  },
+  "VN-MED-0242": {
+    "title": "Học sinh 9 tuổi nheo mắt, khó đọc chữ trên bảng",
+    "summary": "Trẻ mỏi mắt, hay nheo mắt, khó nhìn bảng nhưng nhìn gần rõ, ánh sáng hội tụ trước võng mạc và khúc xạ liệt điều tiết −2,00 D phù hợp tật cận thị.",
+    "categoryIds": [
+      "eye_ent",
+      "pediatrics"
+    ],
+    "hardness": 1
+  },
+  "VN-MED-0243": {
+    "title": "Người 72 tuổi thấy hình méo ở trung tâm tầm nhìn",
+    "summary": "Người cao tuổi hút thuốc, tăng huyết áp, nhìn mờ nhanh, méo hình trung tâm trên lưới Amsler, vùng dưới hoàng điểm xanh xám gồ cao và tân mạch hắc mạc trên chụp mạch phù hợp thoái hóa hoàng điểm tuổi già.",
+    "categoryIds": [
+      "eye_ent"
+    ],
+    "hardness": 3
+  },
+  "VN-MED-0244": {
+    "title": "Ngạt mũi, đau mặt và chảy mũi mủ một tuần",
+    "summary": "Ngạt mũi bảy ngày, đau nhức vùng mặt cấp, chảy mũi dịch đổi màu xuống họng và mủ nhầy ở phức hợp lỗ ngách với niêm mạc phù nề phù hợp viêm xoang cấp.",
+    "categoryIds": [
+      "eye_ent"
+    ],
+    "hardness": 1
+  },
+  "VN-MED-0245": {
+    "title": "Chảy mủ tai không đau kèm nghe kém kéo dài",
+    "summary": "Tiền sử viêm tai cấp chảy mủ, nay chảy mủ tai không đau, nghe kém, ù tai, thủng màng nhĩ và chảy mủ qua lỗ thủng trên 6 tuần phù hợp viêm tai giữa mạn tính.",
+    "categoryIds": [
+      "eye_ent"
+    ],
+    "hardness": 2
+  },
+  "VN-MED-0246": {
+    "title": "Ho năm ngày sau cảm lạnh, không sốt",
+    "summary": "Ho khạc ít đờm trong sau nhiễm khuẩn hô hấp trên, đau sau xương ức khi ho, ran ngáy giảm sau ho và không có sốt, thở nhanh hay ran nổ phù hợp viêm phế quản cấp.",
+    "categoryIds": [
+      "respiratory"
+    ],
+    "hardness": 1
+  },
+  "VN-MED-0247": {
+    "title": "Khó thở dữ dội ở bệnh nhân đang điều trị nhiễm khuẩn huyết",
+    "summary": "Đang điều trị nhiễm khuẩn huyết, khó thở dữ dội, thâm nhiễm lan tỏa hai bên không do suy tim hay quá tải dịch và P/F 150 mmHg với PEEP 8 phù hợp hội chứng suy hô hấp cấp tiến triển.",
+    "categoryIds": [
+      "respiratory",
+      "emergency"
+    ],
+    "hardness": 2
+  },
+  "VN-MED-0248": {
+    "title": "Sốt cao dao động và đau ngực phải sau viêm phổi",
+    "summary": "Sau viêm phổi, sốt cao dao động, đau ngực kiểu màng phổi, hội chứng ba giảm bên phải, dịch nhiều vách trên siêu âm và chọc hút ra dịch đục hôi phù hợp viêm mủ màng phổi.",
+    "categoryIds": [
+      "respiratory",
+      "infectious"
+    ],
+    "hardness": 2
+  },
+  "VN-MED-0249": {
+    "title": "Thợ cắt đá ho và khó thở tăng dần nhiều năm",
+    "summary": "Hơn 20 năm cắt đá hít bụi silic, ho, khó thở, đau ngực, giảm thể tích phổi và DLCO, đám mờ lớn trên X-quang và khối kết tụ có vôi hóa trên CT phù hợp bệnh bụi phổi silic.",
+    "categoryIds": [
+      "respiratory"
+    ],
+    "hardness": 3
+  },
+  "VN-MED-0250": {
+    "title": "Bà 66 tuổi béo phì đau bẹn và đi khập khiễng",
+    "summary": "Người cao tuổi béo phì đau bẹn lan đùi tăng khi đứng lâu, đi khập khiễng, giảm biên độ khớp háng, khó ngồi xổm, hẹp khe khớp và gai xương phù hợp thoái hóa khớp háng.",
+    "categoryIds": [
+      "musculoskeletal_rheumatology"
+    ],
+    "hardness": 1
+  },
+  "VN-MED-0251": {
+    "title": "Nhân viên văn phòng đau gáy lan xuống tay và tê ngón",
+    "summary": "Đau, hạn chế vận động cổ lan lên chẩm và xuống vai tay, tê bì dọc cánh tay đến ngón, xét nghiệm viêm bình thường và X-quang mất đường cong, gai xương, hẹp lỗ liên hợp phù hợp thoái hóa cột sống cổ.",
+    "categoryIds": [
+      "musculoskeletal_rheumatology"
+    ],
+    "hardness": 1
+  },
+  "VN-MED-0252": {
+    "title": "Phụ nữ đái tháo đường đau và cứng vai trái nhiều tháng",
+    "summary": "Đái tháo đường, đau vai âm ỉ lan cơ nhị đầu, khó với lên cao hay ra sau lưng và hạn chế cả vận động chủ động lẫn thụ động mọi hướng phù hợp viêm quanh khớp vai.",
+    "categoryIds": [
+      "musculoskeletal_rheumatology"
+    ],
+    "hardness": 2
+  },
+  "VN-MED-0253": {
+    "title": "Đau háng tăng dần khi đi lại ở người 45 tuổi",
+    "summary": "Đau háng tăng dần khi đi đứng, hạn chế xoay và dạng khép, đường sáng dưới sụn hình liềm trên X-quang và dấu đường viền kép trên MRI phù hợp hoại tử vô khuẩn chỏm xương đùi.",
+    "categoryIds": [
+      "musculoskeletal_rheumatology"
+    ],
+    "hardness": 2
+  },
+  "VN-MED-0254": {
+    "title": "Sụt cân, no sớm và đa hồng cầu ở người hút thuốc 68 tuổi",
+    "summary": "Người hút thuốc mệt, sụt cân, no sớm, đa hồng cầu, khối thận phải ngấm thuốc và huyết khối tĩnh mạch thận lan tĩnh mạch chủ dưới phù hợp ung thư tế bào thận.",
+    "categoryIds": [
+      "renal_urology",
+      "hematology_oncology"
+    ],
+    "hardness": 2
+  },
+  "VN-MED-0255": {
+    "title": "Đau quặn hông sườn phải lan xuống háng ở người có sỏi thận",
+    "summary": "Tiền sử sỏi thận, đau đột ngột hông sườn phải lan xuống háng, nôn, vã mồ hôi, giãn đài bể thận phải và sỏi niệu quản phải gây tắc trên CT phù hợp thận ứ nước.",
+    "categoryIds": [
+      "renal_urology"
+    ],
+    "hardness": 1
+  },
+  "VN-MED-0256": {
+    "title": "Thiếu niên đau bìu trái dữ dội giữa đêm",
+    "summary": "Thiếu niên thức dậy vì đau bìu trái dữ dội, nôn, bìu sưng cứng, tinh hoàn nằm cao trục ngang, mất phản xạ da bìu và nước tiểu, bạch cầu bình thường phù hợp xoắn tinh hoàn.",
+    "categoryIds": [
+      "renal_urology",
+      "emergency"
+    ],
+    "hardness": 1
+  },
+  "VN-MED-0257": {
+    "title": "Cụ bà dùng lợi tiểu lú lẫn, chuột rút và yếu cơ",
+    "summary": "Người cao tuổi dùng lợi tiểu, lú lẫn, buồn nôn, nôn, chuột rút, yếu cơ, áp lực thẩm thấu huyết tương giảm và natri 124 mEq/L phù hợp hạ natri máu.",
+    "categoryIds": [
+      "renal_urology",
+      "endocrine"
+    ],
+    "hardness": 1
+  },
+  "VN-MED-0258": {
+    "title": "Người suy thận dùng thuốc giữ kali mệt mỏi, T cao nhọn",
+    "summary": "Suy thận dùng thuốc giữ kali, mệt mỏi, sóng T cao nhọn đối xứng, PR kéo dài, QT ngắn và kali 6,2 mmol/L phù hợp tăng kali máu.",
+    "categoryIds": [
+      "renal_urology",
+      "emergency"
+    ],
+    "hardness": 1
+  },
+  "VN-MED-0259": {
+    "title": "Sản phụ bong rau sốc và chảy máu chỗ chọc kim",
+    "summary": "Bong rau rồi sốc, chảy máu kéo dài ở chỗ chọc tĩnh mạch, tiểu cầu giảm, fibrinogen giảm và D-dimer tăng phù hợp đông máu nội mạch rải rác.",
+    "categoryIds": [
+      "hematology_oncology",
+      "obgyn"
+    ],
+    "hardness": 2
+  },
+  "VN-MED-0260": {
+    "title": "Thiếu máu nhẹ hồng cầu nhỏ, nhiều hồng cầu hình bia",
+    "summary": "Thiếu máu nhẹ phát hiện tình cờ, không lách to, hồng cầu nhỏ nhược sắc, nhiều hồng cầu hình bia, test DCIP dương tính và đột biến codon 26 β-globin đồng hợp tử phù hợp bệnh huyết sắc tố E.",
+    "categoryIds": [
+      "hematology_oncology"
+    ],
+    "hardness": 3
+  },
+  "VN-MED-0261": {
+    "title": "Thanh niên sụt cân đột ngột yếu tứ chi, kali rất thấp",
+    "summary": "Nam trẻ sụt cân, đột ngột yếu gốc chi tứ chi không ảnh hưởng mặt cổ, giảm phản xạ, kali trong cơn 2,1 mmol/L và TSH giảm phù hợp liệt chu kỳ hạ kali do nhiễm độc giáp.",
+    "categoryIds": [
+      "endocrine",
+      "neurology"
+    ],
+    "hardness": 3
+  },
+  "VN-MED-0262": {
+    "title": "Nhìn mờ và thở nhanh sâu một ngày sau bữa nhậu",
+    "summary": "Một ngày sau uống rượu, buồn nôn, nôn, nhìn mờ, thở nhanh sâu kiểu toan chuyển hóa, gai thị phù nề và phát hiện cồn độc trong máu phù hợp ngộ độc methanol.",
+    "categoryIds": [
+      "emergency"
+    ],
+    "hardness": 2
+  },
+  "VN-MED-0263": {
+    "title": "Chiến sĩ gục ngã sau hành quân giữa trưa nắng",
+    "summary": "Gắng sức dưới nắng nóng, mệt lả, đau đầu, mất điều hòa, mạch nhanh khi nằm, myoglobin niệu với CK tăng và kiềm hô hấp kèm toan lactic phù hợp say nắng.",
+    "categoryIds": [
+      "emergency"
+    ],
+    "hardness": 2
+  },
+  "VN-MED-0264": {
+    "title": "Khó tiêu, tức vùng gan ở người ăn gỏi cá nhiều năm",
+    "summary": "Ăn gỏi cá lâu năm, khó tiêu, kém ăn, tức vùng gan, bạch cầu ái toan tăng, thành ống mật dày và trứng hình bầu dục có nắp trong phân phù hợp bệnh sán lá gan nhỏ.",
+    "categoryIds": [
+      "infectious",
+      "gastroenterology"
+    ],
+    "hardness": 2
+  },
+  "VN-MED-0265": {
+    "title": "Trẻ 7 tuổi suy dinh dưỡng đau bụng, nôn sau đợt ho khò khè",
+    "summary": "Trẻ suy dinh dưỡng đau bụng, nôn, trước đó có đợt ho khò khè, thấy giun trưởng thành trên phim tiêu hóa và trứng vỏ dày sần sùi trong phân phù hợp bệnh giun đũa.",
+    "categoryIds": [
+      "infectious",
+      "pediatrics"
+    ],
+    "hardness": 1
+  },
+  "VN-MED-0266": {
+    "title": "Ho ra đờm rỉ sắt kéo dài ở người hay ăn cua đá nướng",
+    "summary": "Ho khạc đờm nhiều tháng, đau ngực, ho máu đờm rỉ sắt nhưng không sốt và thể trạng ít suy sụp, hay ăn cua đá nướng và trứng có nắp trong đờm phù hợp bệnh sán lá phổi.",
+    "categoryIds": [
+      "infectious",
+      "respiratory"
+    ],
+    "hardness": 3
+  },
+  "VN-MED-0267": {
+    "title": "Trẻ chưa tiêm chủng đau họng, màng xám bám chắc amidan",
+    "summary": "Trẻ ở vùng tiêm chủng thấp đau họng, sốt nhẹ, cổ sưng to, màng giả xám bẩn bám chắc chảy máu khi bóc và trực khuẩn Gram dương xếp hình chữ Hán phù hợp bạch hầu.",
+    "categoryIds": [
+      "infectious",
+      "pediatrics"
+    ],
+    "hardness": 2
+  },
+  "VN-MED-0268": {
+    "title": "Trẻ 4 tuổi ho thành cơn kết thúc bằng tiếng rít",
+    "summary": "Viêm long rồi ho thành cơn nặng về đêm, mặt tím, đỏ mắt, khạc đờm dính trong và thở rít vào cuối cơn phù hợp ho gà.",
+    "categoryIds": [
+      "pediatrics",
+      "infectious"
+    ],
+    "hardness": 1
+  },
+  "VN-MED-0269": {
+    "title": "Học sinh sốt và ban phỏng nước nhiều lứa tuổi",
+    "summary": "Tiếp xúc bạn bị ban phỏng nước, sốt, ban mọc từ mặt thân lan toàn thân, nốt phỏng lõm giữa và nhiều lứa tổn thương cùng lúc, IgM đặc hiệu dương tính phù hợp thủy đậu.",
+    "categoryIds": [
+      "infectious",
+      "dermatology",
+      "pediatrics"
+    ],
+    "hardness": 1
+  },
+  "VN-MED-0270": {
+    "title": "Trẻ 8 tuổi sưng đau trước tai hai bên, đau khi uống nước cam",
+    "summary": "Đau khi nhai nuốt, đau tăng khi uống nước chua, sưng trước dưới tai trái rồi phải, dái tai bị đẩy lên ra ngoài và RT-PCR dương tính phù hợp quai bị.",
+    "categoryIds": [
+      "infectious",
+      "pediatrics"
+    ],
+    "hardness": 1
+  },
+  "VN-MED-0271": {
+    "title": "Sinh viên ở trọ sốt, nôn rồi vàng da",
+    "summary": "Sống nơi vệ sinh kém, ăn quán vỉa hè, sốt, mệt, chán ăn, nôn rồi vàng da, ALT và bilirubin tăng cao, IgM kháng virus đặc hiệu dương tính phù hợp viêm gan A.",
+    "categoryIds": [
+      "gastroenterology",
+      "infectious"
+    ],
+    "hardness": 1
+  },
+  "VN-MED-0272": {
+    "title": "Sốt, thay đổi tính tình, ảo khứu và co giật",
+    "summary": "Sốt đau đầu cấp, cáu gắt khác thường, ngửi mùi lạ, co giật, phóng điện dạng động kinh thùy thái dương và tăng tín hiệu T2 thái dương trong không đối xứng phù hợp viêm não do virus Herpes simplex.",
+    "categoryIds": [
+      "neurology",
+      "infectious"
+    ],
+    "hardness": 2
+  },
+  "VN-MED-0273": {
+    "title": "Phụ nữ trẻ đau đầu mạch đập một bên quanh kỳ kinh",
+    "summary": "Đau đầu tái diễn từ tuổi dậy thì, hay quanh kỳ kinh, vùng trán thái dương một bên kiểu mạch đập, sợ ánh sáng, buồn nôn và khám thần kinh ngoài cơn bình thường phù hợp đau nửa đầu.",
+    "categoryIds": [
+      "neurology"
+    ],
+    "hardness": 1
+  },
+  "VN-MED-0274": {
+    "title": "Đau sau tai rồi méo mặt, không nhăn được trán",
+    "summary": "Đau sau tai phải rồi đột ngột méo mặt, nửa mặt phải mất biểu cảm, mắt nhắm không kín và liệt cả nửa trên lẫn nửa dưới mặt kể cả trán phù hợp liệt dây thần kinh mặt ngoại biên.",
+    "categoryIds": [
+      "neurology"
+    ],
+    "hardness": 1
+  },
+  "VN-MED-0275": {
+    "title": "Thanh niên ít ngủ, nói nhanh và tiêu xài quá mức",
+    "summary": "Một tuần phấn khích, tăng hoạt động, giảm nhu cầu ngủ, nói nhanh, tư duy phi tán, tiêu xài quá mức trên nền một đợt trầm cảm trước đó phù hợp rối loạn lưỡng cực.",
+    "categoryIds": [
+      "psychiatry"
+    ],
+    "hardness": 2
+  },
+  "VN-MED-0276": {
+    "title": "Trẻ 2 tuổi không giao tiếp mắt, hay xếp đồ chơi thành hàng",
+    "summary": "Gia đình có người chậm phát triển, 15 tháng chưa biết chỉ tay, không giao tiếp mắt, hay xếp đồ chơi thành hàng và rất khó chịu khi có thay đổi nhỏ phù hợp rối loạn phổ tự kỷ.",
+    "categoryIds": [
+      "psychiatry",
+      "pediatrics"
+    ],
+    "hardness": 2
+  },
+  "VN-MED-0277": {
+    "title": "Trẻ 7 tuổi không ngồi yên trong lớp và hay buột miệng",
+    "summary": "Dễ phân tâm, hay rời chỗ ngồi, khó chờ đến lượt, buột miệng trả lời trước khi hỏi xong và ảnh hưởng ở cả nhà lẫn trường phù hợp rối loạn tăng động giảm chú ý.",
+    "categoryIds": [
+      "psychiatry",
+      "pediatrics"
+    ],
+    "hardness": 1
+  },
+  "VN-MED-0278": {
+    "title": "Người đái tháo đường 15 năm nhìn giảm nhẹ",
+    "summary": "Đái tháo đường típ 2 lâu năm, thị lực giảm nhẹ, vi phình mạch, xuất huyết chấm, xuất tiết cứng hình vòng quanh hoàng điểm và võng mạc trung tâm dày phù hợp bệnh võng mạc đái tháo đường.",
+    "categoryIds": [
+      "eye_ent",
+      "endocrine"
+    ],
+    "hardness": 1
+  },
+  "VN-MED-0279": {
+    "title": "Hắt hơi từng tràng và ngứa mũi theo mùa",
+    "summary": "Hắt hơi từng tràng, chảy mũi trong, ngứa mũi và mắt tái phát theo mùa, niêm mạc mũi nhợt và xét nghiệm dị nguyên đặc hiệu dương tính phù hợp viêm mũi dị ứng.",
+    "categoryIds": [
+      "eye_ent"
+    ],
+    "hardness": 1
+  },
+  "VN-MED-0280": {
+    "title": "Ngạt mũi, chảy mủ và giảm ngửi hơn ba tháng",
+    "summary": "Người hút thuốc ngạt mũi thường xuyên, xì mũi mủ đặc, giảm ngửi, mủ đọng ở khe giữa khi nội soi và triệu chứng kéo dài trên 12 tuần phù hợp viêm mũi xoang mạn tính.",
+    "categoryIds": [
+      "eye_ent"
+    ],
+    "hardness": 2
+  },
+  "VN-MED-0281": {
+    "title": "Đau đầu buổi sáng và ngáy như ngạt thở khi ngủ",
+    "summary": "Đau đầu buổi sáng, kém tập trung ban ngày, thức giấc nhiều lần, thở phì phò như ngạt khi ngủ và đa ký giấc ngủ thấy ngừng thở do tắc đường thở trên còn cử động ngực bụng phù hợp ngưng thở khi ngủ do tắc nghẽn.",
+    "categoryIds": [
+      "respiratory"
+    ],
+    "hardness": 2
+  },
+  "VN-MED-0282": {
+    "title": "Người 68 tuổi khó thở tăng dần, ho khan và ran nổ hai đáy",
+    "summary": "Từng hút thuốc, khó thở gắng sức tăng dần nhiều tháng, ho khan, ran nổ khô hai đáy, rối loạn thông khí hạn chế và hình tổ ong dưới màng phổi trên HRCT phù hợp xơ phổi vô căn.",
+    "categoryIds": [
+      "respiratory"
+    ],
+    "hardness": 3
+  },
+  "VN-MED-0283": {
+    "title": "Đau bụng tái diễn thay đổi theo căng thẳng công việc",
+    "summary": "Phụ nữ trẻ đau bụng tái diễn nặng lên khi căng thẳng, kèm thay đổi số lần và hình dạng phân, không đau về đêm và xét nghiệm bình thường phù hợp hội chứng ruột kích thích.",
+    "categoryIds": [
+      "gastroenterology"
+    ],
+    "hardness": 1
+  },
+  "VN-MED-0284": {
+    "title": "Đi ngoài ra máu đỏ tươi không đau ở người táo bón lâu năm",
+    "summary": "Táo bón lâu năm phải rặn, máu đỏ tươi thấm giấy hoặc nhỏ giọt, không đau, búi tĩnh mạch trên đường lược phủ niêm mạc và nội soi không thấy nguồn chảy máu khác phù hợp bệnh trĩ.",
+    "categoryIds": [
+      "gastroenterology"
+    ],
+    "hardness": 1
+  },
+  "VN-MED-0285": {
+    "title": "Trẻ 9 tuổi sốt cao và sưng nóng đỏ cẳng chân",
+    "summary": "Sốt cao rét run, đau mơ hồ cẳng chân rồi sưng nóng đỏ đau rõ, gối lân cận sưng, CRP và máu lắng tăng, chọc hút ra mủ mọc tụ cầu vàng phù hợp viêm xương tủy.",
+    "categoryIds": [
+      "musculoskeletal_rheumatology",
+      "infectious",
+      "pediatrics"
+    ],
+    "hardness": 2
+  },
+  "VN-MED-0286": {
+    "title": "Cầu thủ trẻ ngất khi đang thi đấu",
+    "summary": "Vận động viên trẻ ngất khi gắng sức, hồi hộp, thổi tâm thu không lan cổ tăng khi làm Valsalva, mạch cảnh hai đỉnh và thành thất trái dày 22 mm phù hợp bệnh cơ tim phì đại.",
+    "categoryIds": [
+      "cardiology"
+    ],
+    "hardness": 2
+  },
+  "VN-MED-0287": {
+    "title": "Nam 22 tuổi khỏe mạnh đau ngực và men tim tăng",
+    "summary": "Người trẻ không yếu tố nguy cơ đau ngực, ST biến đổi kiểu thiếu máu, men tim tăng và MRI tim có phù nề cùng ngấm gadolinium muộn dưới thượng tâm mạc và giữa thành phù hợp viêm cơ tim.",
+    "categoryIds": [
+      "cardiology"
+    ],
+    "hardness": 2
+  },
+  "VN-MED-0288": {
+    "title": "Người hút thuốc lào đau chân khi đi, đứng nghỉ thì đỡ",
+    "summary": "Hút thuốc lâu năm, đau chân phải khi đi bộ đỡ khi đứng nghỉ, da cẳng chân mỏng nhợt lông thưa, mất mạch khoeo và ABI 0,7 phù hợp bệnh động mạch ngoại biên.",
+    "categoryIds": [
+      "cardiology"
+    ],
+    "hardness": 2
+  },
+  "VN-MED-0289": {
+    "title": "Da xanh và tê bì chân ở người đã cắt toàn bộ dạ dày",
+    "summary": "Đã cắt toàn bộ dạ dày, mệt, da xanh âm thầm, sút cân, giảm cảm giác rung hai chân, thiếu máu hồng cầu khổng lồ và MMA tăng phù hợp thiếu máu do thiếu vitamin B12.",
+    "categoryIds": [
+      "hematology_oncology"
+    ],
+    "hardness": 2
+  },
+  "VN-MED-0290": {
+    "title": "Thanh niên ngứa toàn thân dai dẳng và hạch cổ to",
+    "summary": "Người trẻ ngứa toàn thân dữ dội không đỡ thuốc, hạch cổ to không đau, bạch cầu ái toan tăng, hạch trung thất và sinh thiết hạch có tế bào bất thường phù hợp u lympho Hodgkin.",
+    "categoryIds": [
+      "hematology_oncology"
+    ],
+    "hardness": 2
+  },
+  "VN-MED-0291": {
+    "title": "Trẻ 7 tuổi đau bụng, sưng cổ chân và ban tím ở mông chân",
+    "summary": "Sau viêm hô hấp trên, đau bụng quặn, sưng đau cổ chân, máu ẩn trong phân, đái máu có trụ hồng cầu và ban xuất huyết sờ thấy ở mông và cẳng chân phù hợp viêm mạch IgA.",
+    "categoryIds": [
+      "pediatrics",
+      "musculoskeletal_rheumatology"
+    ],
+    "hardness": 2
+  },
+  "VN-MED-0292": {
+    "title": "Trẻ 6 tuần vàng da kéo dài và phân bạc màu từ sớm",
+    "summary": "Vàng da kéo dài sau sinh, nước tiểu sẫm, phân bạc màu liên tục, bilirubin trực tiếp tăng, không thấy túi mật và không có ống mật ngoài gan thông trên chụp đường mật phù hợp teo đường mật bẩm sinh.",
+    "categoryIds": [
+      "pediatrics",
+      "gastroenterology"
+    ],
+    "hardness": 2
+  },
+  "VN-MED-0293": {
+    "title": "Trẻ sơ sinh chướng bụng, chưa đi phân su sau 48 giờ",
+    "summary": "Trẻ sơ sinh chướng bụng, nôn, chậm đi phân su quá 48 giờ, đoạn đại tràng xa hẹp có giãn phía trên, mất phản xạ ức chế hậu môn và không có tế bào hạch trên sinh thiết phù hợp bệnh Hirschsprung.",
+    "categoryIds": [
+      "pediatrics",
+      "gastroenterology"
+    ],
+    "hardness": 2
+  },
+  "VN-MED-0294": {
+    "title": "Trẻ 4 tuần nôn vọt không dịch mật sau bú",
+    "summary": "Trẻ bú tốt từ lúc sinh rồi nôn vọt không mật sau bú, sóng nhu động dạ dày, khối hình ô liu ở thượng vị phải và môn vị dày 4 mm trên siêu âm phù hợp hẹp phì đại môn vị.",
+    "categoryIds": [
+      "pediatrics",
+      "gastroenterology"
+    ],
+    "hardness": 2
+  },
+  "VN-MED-0296": {
+    "title": "Ngứa khắp người và sẩn phù vài giờ sau ăn hải sản",
+    "summary": "Ngứa nhiều sau ăn hải sản, sẩn phù đỏ to nhỏ khác nhau, tụ thành mảng đa cung bờ rõ và thay đổi nhanh, chỗ cũ mất chỗ mới nổi phù hợp mày đay.",
+    "categoryIds": [
+      "dermatology"
+    ],
+    "hardness": 1
+  },
+  "VN-MED-0297": {
+    "title": "Mảng đỏ hình vòng có vảy ở bụng, hay dùng chung khăn tắm",
+    "summary": "Dùng chung khăn tắm, ngứa, mảng đỏ hình khuyên bờ đỏ bong vảy có mụn nước, trung tâm lành và soi KOH vảy bờ thấy sợi nấm phù hợp nấm da.",
+    "categoryIds": [
+      "dermatology",
+      "infectious"
+    ],
+    "hardness": 1
+  },
+  "VN-MED-0298": {
+    "title": "Học sinh 16 tuổi nổi nhiều mụn trên mặt",
+    "summary": "Thiếu niên có mụn mủ, sẩn đỏ nhiều giai đoạn ở trán má, tăng sắc tố sau viêm và nhân mụn đầu đen, đầu trắng phù hợp trứng cá thông thường.",
+    "categoryIds": [
+      "dermatology"
+    ],
+    "hardness": 1
+  },
+  "VN-MED-0299": {
+    "title": "Ngứa và mảng đỏ đúng chỗ khóa đồng hồ ở cổ tay",
+    "summary": "Ngứa là chính, mảng hồng ban bong vảy bờ rõ đúng vùng tiếp xúc khóa đồng hồ niken và thử nghiệm áp da dương tính tăng dần với niken phù hợp viêm da tiếp xúc dị ứng.",
+    "categoryIds": [
+      "dermatology"
+    ],
+    "hardness": 1
+  },
+  "VN-MED-0300": {
+    "title": "Mảng da trắng đối xứng ở hai tay ở người có bệnh tuyến giáp",
+    "summary": "Có bệnh tuyến giáp tự miễn, dát mất sắc tố bờ rõ đối xứng không viêm, lông trên dát bạc trắng và phát sáng trắng xanh dưới đèn Wood phù hợp bạch biến.",
+    "categoryIds": [
+      "dermatology"
+    ],
+    "hardness": 1
+  },
+  "VN-MED-0295": {
+    "title": "Trẻ 3 tuổi chán ăn, sốt và mẹ sờ thấy khối ở bụng",
+    "summary": "Trẻ nhỏ chán ăn, buồn nôn, sốt, khối bụng không đau, tăng huyết áp, khối đặc xuất phát từ thận phải trên siêu âm và mô bệnh học ba thành phần nguyên bào mầm, mô đệm, biểu mô phù hợp u nguyên bào thận.",
+    "categoryIds": [
+      "pediatrics",
+      "hematology_oncology"
+    ],
+    "hardness": 2
+  }
+}

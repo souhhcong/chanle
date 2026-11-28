@@ -600,6 +600,606 @@
     {
       "caseId": 511,
       "hardness": 4
+    },
+    {
+      "caseId": 512,
+      "hardness": 3
+    },
+    {
+      "caseId": 513,
+      "hardness": 3
+    },
+    {
+      "caseId": 514,
+      "hardness": 3
+    },
+    {
+      "caseId": 515,
+      "hardness": 3
+    },
+    {
+      "caseId": 516,
+      "hardness": 2
+    },
+    {
+      "caseId": 517,
+      "hardness": 2
+    },
+    {
+      "caseId": 518,
+      "hardness": 3
+    },
+    {
+      "caseId": 519,
+      "hardness": 3
+    },
+    {
+      "caseId": 520,
+      "hardness": 2
+    },
+    {
+      "caseId": 521,
+      "hardness": 3
+    },
+    {
+      "caseId": 522,
+      "hardness": 2
+    },
+    {
+      "caseId": 523,
+      "hardness": 3
+    },
+    {
+      "caseId": 524,
+      "hardness": 2
+    },
+    {
+      "caseId": 525,
+      "hardness": 2
+    },
+    {
+      "caseId": 526,
+      "hardness": 2
+    },
+    {
+      "caseId": 527,
+      "hardness": 3
+    },
+    {
+      "caseId": 528,
+      "hardness": 3
+    },
+    {
+      "caseId": 529,
+      "hardness": 2
+    },
+    {
+      "caseId": 530,
+      "hardness": 3
+    },
+    {
+      "caseId": 531,
+      "hardness": 2
+    },
+    {
+      "caseId": 532,
+      "hardness": 2
+    },
+    {
+      "caseId": 533,
+      "hardness": 4
+    },
+    {
+      "caseId": 534,
+      "hardness": 3
+    },
+    {
+      "caseId": 535,
+      "hardness": 3
+    },
+    {
+      "caseId": 536,
+      "hardness": 2
+    },
+    {
+      "caseId": 537,
+      "hardness": 4
+    },
+    {
+      "caseId": 538,
+      "hardness": 3
+    },
+    {
+      "caseId": 539,
+      "hardness": 4
+    },
+    {
+      "caseId": 540,
+      "hardness": 3
+    },
+    {
+      "caseId": 541,
+      "hardness": 3
+    },
+    {
+      "caseId": 542,
+      "hardness": 2
+    },
+    {
+      "caseId": 543,
+      "hardness": 2
+    },
+    {
+      "caseId": 544,
+      "hardness": 2
+    },
+    {
+      "caseId": 545,
+      "hardness": 1
+    },
+    {
+      "caseId": 546,
+      "hardness": 4
+    },
+    {
+      "caseId": 547,
+      "hardness": 2
+    },
+    {
+      "caseId": 548,
+      "hardness": 2
+    },
+    {
+      "caseId": 549,
+      "hardness": 2
+    },
+    {
+      "caseId": 550,
+      "hardness": 1
+    },
+    {
+      "caseId": 551,
+      "hardness": 2
+    },
+    {
+      "caseId": 552,
+      "hardness": 3
+    },
+    {
+      "caseId": 553,
+      "hardness": 1
+    },
+    {
+      "caseId": 554,
+      "hardness": 3
+    },
+    {
+      "caseId": 555,
+      "hardness": 2
+    },
+    {
+      "caseId": 556,
+      "hardness": 2
+    },
+    {
+      "caseId": 557,
+      "hardness": 2
+    },
+    {
+      "caseId": 558,
+      "hardness": 3
+    },
+    {
+      "caseId": 559,
+      "hardness": 2
+    },
+    {
+      "caseId": 560,
+      "hardness": 3
+    },
+    {
+      "caseId": 561,
+      "hardness": 4
+    },
+    {
+      "caseId": 562,
+      "hardness": 2
+    },
+    {
+      "caseId": 563,
+      "hardness": 2
+    },
+    {
+      "caseId": 564,
+      "hardness": 1
+    },
+    {
+      "caseId": 565,
+      "hardness": 2
+    },
+    {
+      "caseId": 566,
+      "hardness": 2
+    },
+    {
+      "caseId": 567,
+      "hardness": 2
+    },
+    {
+      "caseId": 568,
+      "hardness": 2
+    },
+    {
+      "caseId": 569,
+      "hardness": 2
+    },
+    {
+      "caseId": 570,
+      "hardness": 2
+    },
+    {
+      "caseId": 571,
+      "hardness": 2
+    },
+    {
+      "caseId": 572,
+      "hardness": 3
+    },
+    {
+      "caseId": 573,
+      "hardness": 2
+    },
+    {
+      "caseId": 574,
+      "hardness": 3
+    },
+    {
+      "caseId": 575,
+      "hardness": 2
+    },
+    {
+      "caseId": 576,
+      "hardness": 1
+    },
+    {
+      "caseId": 577,
+      "hardness": 1
+    },
+    {
+      "caseId": 578,
+      "hardness": 2
+    },
+    {
+      "caseId": 579,
+      "hardness": 2
+    },
+    {
+      "caseId": 580,
+      "hardness": 3
+    },
+    {
+      "caseId": 581,
+      "hardness": 2
+    },
+    {
+      "caseId": 582,
+      "hardness": 2
+    },
+    {
+      "caseId": 583,
+      "hardness": 1
+    },
+    {
+      "caseId": 584,
+      "hardness": 1
+    },
+    {
+      "caseId": 585,
+      "hardness": 2
+    },
+    {
+      "caseId": 586,
+      "hardness": 2
+    },
+    {
+      "caseId": 587,
+      "hardness": 3
+    },
+    {
+      "caseId": 588,
+      "hardness": 3
+    },
+    {
+      "caseId": 589,
+      "hardness": 2
+    },
+    {
+      "caseId": 590,
+      "hardness": 3
+    },
+    {
+      "caseId": 591,
+      "hardness": 3
+    },
+    {
+      "caseId": 592,
+      "hardness": 3
+    },
+    {
+      "caseId": 593,
+      "hardness": 3
+    },
+    {
+      "caseId": 594,
+      "hardness": 2
+    },
+    {
+      "caseId": 595,
+      "hardness": 1
+    },
+    {
+      "caseId": 596,
+      "hardness": 1
+    },
+    {
+      "caseId": 597,
+      "hardness": 3
+    },
+    {
+      "caseId": 598,
+      "hardness": 3
+    },
+    {
+      "caseId": 599,
+      "hardness": 2
+    },
+    {
+      "caseId": 600,
+      "hardness": 2
+    },
+    {
+      "caseId": 601,
+      "hardness": 2
+    },
+    {
+      "caseId": 602,
+      "hardness": 2
+    },
+    {
+      "caseId": 603,
+      "hardness": 1
+    },
+    {
+      "caseId": 604,
+      "hardness": 3
+    },
+    {
+      "caseId": 605,
+      "hardness": 1
+    },
+    {
+      "caseId": 606,
+      "hardness": 2
+    },
+    {
+      "caseId": 607,
+      "hardness": 1
+    },
+    {
+      "caseId": 608,
+      "hardness": 2
+    },
+    {
+      "caseId": 609,
+      "hardness": 2
+    },
+    {
+      "caseId": 610,
+      "hardness": 3
+    },
+    {
+      "caseId": 611,
+      "hardness": 1
+    },
+    {
+      "caseId": 612,
+      "hardness": 1
+    },
+    {
+      "caseId": 613,
+      "hardness": 2
+    },
+    {
+      "caseId": 614,
+      "hardness": 2
+    },
+    {
+      "caseId": 615,
+      "hardness": 2
+    },
+    {
+      "caseId": 616,
+      "hardness": 1
+    },
+    {
+      "caseId": 617,
+      "hardness": 1
+    },
+    {
+      "caseId": 618,
+      "hardness": 1
+    },
+    {
+      "caseId": 619,
+      "hardness": 1
+    },
+    {
+      "caseId": 620,
+      "hardness": 2
+    },
+    {
+      "caseId": 621,
+      "hardness": 3
+    },
+    {
+      "caseId": 622,
+      "hardness": 3
+    },
+    {
+      "caseId": 623,
+      "hardness": 2
+    },
+    {
+      "caseId": 624,
+      "hardness": 2
+    },
+    {
+      "caseId": 625,
+      "hardness": 2
+    },
+    {
+      "caseId": 626,
+      "hardness": 1
+    },
+    {
+      "caseId": 627,
+      "hardness": 3
+    },
+    {
+      "caseId": 628,
+      "hardness": 2
+    },
+    {
+      "caseId": 629,
+      "hardness": 1
+    },
+    {
+      "caseId": 630,
+      "hardness": 1
+    },
+    {
+      "caseId": 631,
+      "hardness": 1
+    },
+    {
+      "caseId": 632,
+      "hardness": 1
+    },
+    {
+      "caseId": 633,
+      "hardness": 2
+    },
+    {
+      "caseId": 634,
+      "hardness": 1
+    },
+    {
+      "caseId": 635,
+      "hardness": 1
+    },
+    {
+      "caseId": 636,
+      "hardness": 2
+    },
+    {
+      "caseId": 637,
+      "hardness": 2
+    },
+    {
+      "caseId": 638,
+      "hardness": 1
+    },
+    {
+      "caseId": 639,
+      "hardness": 1
+    },
+    {
+      "caseId": 640,
+      "hardness": 1
+    },
+    {
+      "caseId": 641,
+      "hardness": 2
+    },
+    {
+      "caseId": 642,
+      "hardness": 2
+    },
+    {
+      "caseId": 643,
+      "hardness": 3
+    },
+    {
+      "caseId": 644,
+      "hardness": 1
+    },
+    {
+      "caseId": 645,
+      "hardness": 1
+    },
+    {
+      "caseId": 646,
+      "hardness": 2
+    },
+    {
+      "caseId": 647,
+      "hardness": 2
+    },
+    {
+      "caseId": 648,
+      "hardness": 2
+    },
+    {
+      "caseId": 649,
+      "hardness": 2
+    },
+    {
+      "caseId": 650,
+      "hardness": 2
+    },
+    {
+      "caseId": 651,
+      "hardness": 2
+    },
+    {
+      "caseId": 652,
+      "hardness": 2
+    },
+    {
+      "caseId": 653,
+      "hardness": 2
+    },
+    {
+      "caseId": 654,
+      "hardness": 2
+    },
+    {
+      "caseId": 655,
+      "hardness": 2
+    },
+    {
+      "caseId": 656,
+      "hardness": 1
+    },
+    {
+      "caseId": 657,
+      "hardness": 1
+    },
+    {
+      "caseId": 658,
+      "hardness": 1
+    },
+    {
+      "caseId": 659,
+      "hardness": 1
+    },
+    {
+      "caseId": 660,
+      "hardness": 1
+    },
+    {
+      "caseId": 661,
+      "hardness": 2
     }
   ]
 }

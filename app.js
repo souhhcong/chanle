@@ -3,6 +3,8 @@ const REVISION_URL = "revision-data.json";
 const DIFFICULTY_URL = "case-difficulty.json";
 const MAX_CLUES = 6;
 const MAX_ATTEMPTS = MAX_CLUES;
+// A case may carry a second, independent six-clue vignette in alt_clue1..alt_clue6.
+const ALT_CLUE_FIELDS = Array.from({ length: MAX_CLUES }, (_, index) => `alt_clue${index + 1}`);
 const STORAGE_KEY = "chanle-stats-v1";
 const STATE_KEY = "chanle-daily-state-v4";
 const PREVIOUS_STATE_KEY = "chanle-daily-state-v3";
@@ -104,12 +106,16 @@ function validateCaseRows(rows) {
   const ids = new Set();
   const diagnoses = new Map();
   const answers = new Map();
+  const codes = new Map();
   const required = ["id", "title", "diagnosis", "icd_code", "icd_label", "summary",
     ...Array.from({ length: MAX_CLUES }, (_, index) => `clue${index + 1}`)];
   rows.forEach((row) => {
     required.forEach((field) => {
       if (!row[field]?.trim()) throw new Error(`Case ${row.id || "?"}: missing ${field}`);
     });
+    // The second clue set is optional but must be complete when present.
+    const altFilled = ALT_CLUE_FIELDS.filter((field) => row[field]?.trim()).length;
+    if (altFilled !== 0 && altFilled !== MAX_CLUES) throw new Error(`Case ${row.id}: incomplete alternative clue set`);
     if (!/^\d+$/.test(row.id) || Number(row.id) < 1 || ids.has(Number(row.id))) {
       throw new Error(`Invalid or duplicate case ID: ${row.id}`);
     }
@@ -129,16 +135,34 @@ function validateCaseRows(rows) {
       const note = row[`${prefix}_${isPearl ? "text" : "note"}`]?.trim();
       if (Boolean(name) !== Boolean(note)) throw new Error(`Case ${row.id}: incomplete ${prefix}`);
     }
-    [row.diagnosis, row.icd_code, ...splitList(row.aliases)].forEach((answer) => {
+    // Several cases may share an ICD code (it then grades as no case's answer),
+    // but a code must never equal another case's diagnosis or alias.
+    const code = normalize(row.icd_code);
+    const nameOwner = answers.get(code);
+    if (nameOwner && nameOwner.id !== row.id) {
+      throw new Error(`Answer shared by cases ${nameOwner.id} and ${row.id}: ${row.icd_code}`);
+    }
+    codes.set(code, [...(codes.get(code) ?? []), row.id]);
+    [row.diagnosis, ...splitList(row.aliases)].forEach((answer) => {
       const key = normalize(answer);
       if (!key) throw new Error(`Case ${row.id}: empty normalized answer`);
       const previous = answers.get(key);
-      if (previous && previous.id !== row.id) {
-        throw new Error(`Answer shared by cases ${previous.id} and ${row.id}: ${answer}`);
+      const codeOwner = codes.get(key)?.find((id) => id !== row.id);
+      if ((previous && previous.id !== row.id) || codeOwner) {
+        throw new Error(`Answer shared by cases ${previous?.id ?? codeOwner} and ${row.id}: ${answer}`);
       }
       answers.set(key, { id: row.id });
     });
   });
+}
+
+// An ICD code is an accepted answer only for the one case that carries it.
+function hasUniqueCode(item) {
+  return CASES.filter((other) => other.icdCode === item.icdCode).length < 2;
+}
+
+function acceptedAnswers(item) {
+  return [item.diagnosis, ...(hasUniqueCode(item) ? [item.icdCode] : []), ...item.aliases];
 }
 
 function splitList(value = "") {
@@ -159,6 +183,8 @@ function pairList(row, prefix, count) {
 
 function rowToCase(row) {
   const clues = Array.from({ length: MAX_CLUES }, (_, index) => row[`clue${index + 1}`]);
+  const altClues = ALT_CLUE_FIELDS.map((field) => row[field]);
+  const clueSets = altClues.every((clue) => clue?.trim()) ? [clues, altClues] : [clues];
   const pearls = Object.fromEntries(pairList(row, "pearl", 2));
 
   return {
@@ -169,6 +195,7 @@ function rowToCase(row) {
     diagnosis: row.diagnosis,
     aliases: splitList(row.aliases),
     clues,
+    clueSets,
     summary: row.summary,
     pearls,
     differentials: pairList(row, "differential", 3)
@@ -418,6 +445,7 @@ function validRound(saved, caseData) {
     saved.revealed <= MAX_CLUES && Array.isArray(saved.attempts) && saved.attempts.length <= MAX_ATTEMPTS &&
     saved.attempts.every((attempt) => typeof attempt?.text === "string" && typeof attempt.correct === "boolean" &&
       (attempt.kind === undefined || attempt.kind === "reveal") && !(attempt.kind === "reveal" && attempt.correct)) &&
+    (saved.clueSet === undefined || (Number.isInteger(saved.clueSet) && saved.clueSet >= 0 && saved.clueSet < (caseData.clueSets?.length ?? 1))) &&
     (saved.gaveUp === undefined || typeof saved.gaveUp === "boolean") &&
     !(saved.gaveUp && saved.attempts.some(a => a.correct)) &&
     typeof saved.finished === "boolean" && saved.finished === (saved.gaveUp === true || saved.attempts.some((a) => a.correct) || saved.attempts.length === MAX_ATTEMPTS);
@@ -465,7 +493,7 @@ function saveDailyState() {
   if (mode !== "daily") return;
   const store = dailyStore();
   store.rounds[gameType] ??= {};
-  store.rounds[gameType][difficulty] = {caseId:currentCase.id, revealed, attempts, finished, gaveUp};
+  store.rounds[gameType][difficulty] = {caseId:currentCase.id, clueSet:currentCase.clueSet ?? 0, revealed, attempts, finished, gaveUp};
   localStorage.setItem(STATE_KEY, JSON.stringify(store));
 }
 
@@ -480,13 +508,34 @@ function loadDailyState(caseData) {
 }
 
 function isCorrect(guess) {
-  const accepted = [currentCase.diagnosis, currentCase.icdCode, ...currentCase.aliases];
+  const accepted = acceptedAnswers(currentCase);
   const normalizedGuess = normalize(guess);
   return Boolean(normalizedGuess) && accepted.some((answer) => normalize(answer) === normalizedGuess);
 }
 
+// Last clue set shown per case in practice, so the same case alternates vignettes instead of repeating one.
+const CLUE_SET_KEY = "chanle-clue-sets-v1";
+
+function chooseClueSet(caseData, restore, random = Math.random) {
+  const count = caseData.clueSets?.length ?? 1;
+  if (count < 2) return 0;
+  if (mode === "daily") {
+    const saved = restore ? dailyStore().rounds[gameType]?.[difficulty] : null;
+    if (saved?.caseId === caseData.id && validRound(saved, caseData)) return saved.clueSet ?? 0;
+    return Math.min(count - 1, Math.floor(hashUnit(`${todayKey()}:${gameType}:${caseData.id}`) * count));
+  }
+  const last = readStored(CLUE_SET_KEY, {})?.[caseData.id];
+  const options = Array.from({ length: count }, (_, index) => index).filter((index) => index !== last);
+  const chosen = options[Math.floor(random() * options.length)] ?? 0;
+  try {
+    localStorage.setItem(CLUE_SET_KEY, JSON.stringify({...readStored(CLUE_SET_KEY, {}), [caseData.id]: chosen}));
+  } catch { /* storage unavailable: the choice just is not remembered */ }
+  return chosen;
+}
+
 function setCase(caseData, restore = false) {
-  currentCase = caseData;
+  const clueSet = chooseClueSet(caseData, restore);
+  currentCase = {...caseData, clues: caseData.clueSets?.[clueSet] ?? caseData.clues, clueSet};
   animateReveal = false;
   revealed = 1;
   attempts = [];
@@ -863,7 +912,8 @@ let activeSuggestion = -1;
 function hydrateDiagnosisList() {
   const names = new Set();
   const pool = mode === "daily" ? CASES : practicePool();
-  allowedGuessKeys = new Set(pool.map((item) => normalize(item.icdCode)));
+  // A code shared by several cases can never be right, so it is not offered as a guess.
+  allowedGuessKeys = new Set(pool.filter(hasUniqueCode).map((item) => normalize(item.icdCode)));
   nameCases = new Map();
   codeCases = new Map();
   const link = (map, key, id) => map.set(key, (map.get(key) ?? new Set()).add(id));
@@ -880,7 +930,7 @@ function hydrateDiagnosisList() {
     // Drop accentless aliases that only duplicate an accented name.
     .filter((entry) => entry.name !== entry.key);
   const codes = new Map();
-  pool.forEach((item) => { if (!codes.has(item.icdCode)) codes.set(item.icdCode, item.icdLabel); });
+  pool.filter(hasUniqueCode).forEach((item) => { if (!codes.has(item.icdCode)) codes.set(item.icdCode, item.icdLabel); });
   [...codes].sort(([a], [b]) => a.localeCompare(b)).forEach(([code, label]) =>
     suggestionNames.push({name: code, key: normalize(code), label: `${code} — ${label}`}));
   suggestionNames.forEach((entry) => allowedGuessKeys.add(entry.key));

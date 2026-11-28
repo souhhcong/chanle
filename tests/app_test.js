@@ -35,7 +35,7 @@ Deno.test("all diagnoses, codes and synonyms work in all difficulties and Unicod
     currentCase = item;
     return Object.keys(DIFFICULTY_LABELS).every((level) => {
       difficulty = level;
-      return [item.diagnosis, item.icdCode, ...item.aliases].every((answer) =>
+      return acceptedAnswers(item).every((answer) =>
         [answer, answer.toUpperCase(), answer.normalize("NFD"), normalize(answer)]
           .every((variant) => isCorrect(variant)));
     });

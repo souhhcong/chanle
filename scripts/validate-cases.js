@@ -128,7 +128,7 @@ if (import.meta.main) {
       for (const type of Object.keys(GAME_LABELS)) for (const level of Object.keys(DIFFICULTY_LABELS)) {
         gameType = type;
         difficulty = level;
-        for (const answer of [item.diagnosis, item.icdCode, ...item.aliases]) {
+        for (const answer of acceptedAnswers(item)) {
           if (!isCorrect(answer)) throw new Error("Rejected answer in case " + item.id);
         }
       }

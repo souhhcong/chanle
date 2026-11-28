@@ -1406,6 +1406,998 @@
         "cardiology",
         "emergency"
       ]
+    },
+    {
+      "caseId": 512,
+      "categoryIds": [
+        "cardiology"
+      ]
+    },
+    {
+      "caseId": 513,
+      "categoryIds": [
+        "hematology_oncology"
+      ]
+    },
+    {
+      "caseId": 514,
+      "categoryIds": [
+        "hematology_oncology"
+      ]
+    },
+    {
+      "caseId": 515,
+      "categoryIds": [
+        "hematology_oncology",
+        "pediatrics"
+      ]
+    },
+    {
+      "caseId": 516,
+      "categoryIds": [
+        "obgyn"
+      ]
+    },
+    {
+      "caseId": 517,
+      "categoryIds": [
+        "obgyn"
+      ]
+    },
+    {
+      "caseId": 518,
+      "categoryIds": [
+        "obgyn",
+        "infectious"
+      ]
+    },
+    {
+      "caseId": 519,
+      "categoryIds": [
+        "obgyn",
+        "infectious"
+      ]
+    },
+    {
+      "caseId": 520,
+      "categoryIds": [
+        "obgyn"
+      ]
+    },
+    {
+      "caseId": 521,
+      "categoryIds": [
+        "obgyn",
+        "hematology_oncology"
+      ]
+    },
+    {
+      "caseId": 522,
+      "categoryIds": [
+        "obgyn",
+        "endocrine"
+      ]
+    },
+    {
+      "caseId": 523,
+      "categoryIds": [
+        "obgyn"
+      ]
+    },
+    {
+      "caseId": 524,
+      "categoryIds": [
+        "musculoskeletal_rheumatology",
+        "emergency"
+      ]
+    },
+    {
+      "caseId": 525,
+      "categoryIds": [
+        "emergency"
+      ]
+    },
+    {
+      "caseId": 526,
+      "categoryIds": [
+        "emergency"
+      ]
+    },
+    {
+      "caseId": 527,
+      "categoryIds": [
+        "emergency"
+      ]
+    },
+    {
+      "caseId": 528,
+      "categoryIds": [
+        "emergency"
+      ]
+    },
+    {
+      "caseId": 529,
+      "categoryIds": [
+        "emergency",
+        "psychiatry"
+      ]
+    },
+    {
+      "caseId": 530,
+      "categoryIds": [
+        "emergency"
+      ]
+    },
+    {
+      "caseId": 531,
+      "categoryIds": [
+        "emergency",
+        "gastroenterology"
+      ]
+    },
+    {
+      "caseId": 532,
+      "categoryIds": [
+        "emergency"
+      ]
+    },
+    {
+      "caseId": 533,
+      "categoryIds": [
+        "emergency",
+        "neurology"
+      ]
+    },
+    {
+      "caseId": 534,
+      "categoryIds": [
+        "emergency",
+        "neurology"
+      ]
+    },
+    {
+      "caseId": 535,
+      "categoryIds": [
+        "infectious"
+      ]
+    },
+    {
+      "caseId": 536,
+      "categoryIds": [
+        "infectious",
+        "respiratory"
+      ]
+    },
+    {
+      "caseId": 537,
+      "categoryIds": [
+        "infectious",
+        "musculoskeletal_rheumatology"
+      ]
+    },
+    {
+      "caseId": 538,
+      "categoryIds": [
+        "infectious",
+        "respiratory"
+      ]
+    },
+    {
+      "caseId": 539,
+      "categoryIds": [
+        "infectious",
+        "dermatology"
+      ]
+    },
+    {
+      "caseId": 540,
+      "categoryIds": [
+        "infectious",
+        "neurology"
+      ]
+    },
+    {
+      "caseId": 541,
+      "categoryIds": [
+        "infectious",
+        "respiratory"
+      ]
+    },
+    {
+      "caseId": 542,
+      "categoryIds": [
+        "dermatology",
+        "infectious"
+      ]
+    },
+    {
+      "caseId": 543,
+      "categoryIds": [
+        "infectious",
+        "dermatology"
+      ]
+    },
+    {
+      "caseId": 544,
+      "categoryIds": [
+        "gastroenterology",
+        "infectious"
+      ]
+    },
+    {
+      "caseId": 545,
+      "categoryIds": [
+        "dermatology",
+        "infectious"
+      ]
+    },
+    {
+      "caseId": 546,
+      "categoryIds": [
+        "infectious",
+        "emergency"
+      ]
+    },
+    {
+      "caseId": 547,
+      "categoryIds": [
+        "gastroenterology",
+        "emergency"
+      ]
+    },
+    {
+      "caseId": 548,
+      "categoryIds": [
+        "gastroenterology",
+        "emergency"
+      ]
+    },
+    {
+      "caseId": 549,
+      "categoryIds": [
+        "gastroenterology"
+      ]
+    },
+    {
+      "caseId": 550,
+      "categoryIds": [
+        "gastroenterology"
+      ]
+    },
+    {
+      "caseId": 551,
+      "categoryIds": [
+        "gastroenterology",
+        "infectious"
+      ]
+    },
+    {
+      "caseId": 552,
+      "categoryIds": [
+        "endocrine"
+      ]
+    },
+    {
+      "caseId": 553,
+      "categoryIds": [
+        "endocrine",
+        "emergency"
+      ]
+    },
+    {
+      "caseId": 554,
+      "categoryIds": [
+        "endocrine",
+        "emergency"
+      ]
+    },
+    {
+      "caseId": 555,
+      "categoryIds": [
+        "endocrine"
+      ]
+    },
+    {
+      "caseId": 556,
+      "categoryIds": [
+        "neurology",
+        "endocrine"
+      ]
+    },
+    {
+      "caseId": 557,
+      "categoryIds": [
+        "neurology",
+        "emergency"
+      ]
+    },
+    {
+      "caseId": 558,
+      "categoryIds": [
+        "neurology",
+        "psychiatry"
+      ]
+    },
+    {
+      "caseId": 559,
+      "categoryIds": [
+        "cardiology",
+        "emergency"
+      ]
+    },
+    {
+      "caseId": 560,
+      "categoryIds": [
+        "cardiology",
+        "respiratory"
+      ]
+    },
+    {
+      "caseId": 561,
+      "categoryIds": [
+        "cardiology",
+        "respiratory"
+      ]
+    },
+    {
+      "caseId": 562,
+      "categoryIds": [
+        "cardiology"
+      ]
+    },
+    {
+      "caseId": 563,
+      "categoryIds": [
+        "cardiology",
+        "pediatrics"
+      ]
+    },
+    {
+      "caseId": 564,
+      "categoryIds": [
+        "eye_ent",
+        "pediatrics",
+        "emergency"
+      ]
+    },
+    {
+      "caseId": 565,
+      "categoryIds": [
+        "pediatrics",
+        "obgyn"
+      ]
+    },
+    {
+      "caseId": 566,
+      "categoryIds": [
+        "pediatrics",
+        "gastroenterology"
+      ]
+    },
+    {
+      "caseId": 567,
+      "categoryIds": [
+        "pediatrics",
+        "endocrine"
+      ]
+    },
+    {
+      "caseId": 568,
+      "categoryIds": [
+        "pediatrics",
+        "infectious"
+      ]
+    },
+    {
+      "caseId": 569,
+      "categoryIds": [
+        "pediatrics",
+        "respiratory"
+      ]
+    },
+    {
+      "caseId": 570,
+      "categoryIds": [
+        "pediatrics",
+        "eye_ent"
+      ]
+    },
+    {
+      "caseId": 571,
+      "categoryIds": [
+        "obgyn"
+      ]
+    },
+    {
+      "caseId": 572,
+      "categoryIds": [
+        "obgyn"
+      ]
+    },
+    {
+      "caseId": 573,
+      "categoryIds": [
+        "obgyn"
+      ]
+    },
+    {
+      "caseId": 574,
+      "categoryIds": [
+        "obgyn"
+      ]
+    },
+    {
+      "caseId": 575,
+      "categoryIds": [
+        "obgyn",
+        "emergency"
+      ]
+    },
+    {
+      "caseId": 576,
+      "categoryIds": [
+        "obgyn"
+      ]
+    },
+    {
+      "caseId": 577,
+      "categoryIds": [
+        "obgyn",
+        "hematology_oncology"
+      ]
+    },
+    {
+      "caseId": 578,
+      "categoryIds": [
+        "obgyn",
+        "hematology_oncology"
+      ]
+    },
+    {
+      "caseId": 579,
+      "categoryIds": [
+        "eye_ent",
+        "hematology_oncology"
+      ]
+    },
+    {
+      "caseId": 580,
+      "categoryIds": [
+        "gastroenterology",
+        "hematology_oncology"
+      ]
+    },
+    {
+      "caseId": 581,
+      "categoryIds": [
+        "infectious",
+        "pediatrics"
+      ]
+    },
+    {
+      "caseId": 582,
+      "categoryIds": [
+        "infectious",
+        "gastroenterology"
+      ]
+    },
+    {
+      "caseId": 583,
+      "categoryIds": [
+        "infectious"
+      ]
+    },
+    {
+      "caseId": 584,
+      "categoryIds": [
+        "infectious",
+        "emergency"
+      ]
+    },
+    {
+      "caseId": 585,
+      "categoryIds": [
+        "infectious",
+        "neurology"
+      ]
+    },
+    {
+      "caseId": 586,
+      "categoryIds": [
+        "infectious",
+        "respiratory"
+      ]
+    },
+    {
+      "caseId": 587,
+      "categoryIds": [
+        "infectious",
+        "neurology"
+      ]
+    },
+    {
+      "caseId": 588,
+      "categoryIds": [
+        "infectious"
+      ]
+    },
+    {
+      "caseId": 589,
+      "categoryIds": [
+        "infectious",
+        "gastroenterology"
+      ]
+    },
+    {
+      "caseId": 590,
+      "categoryIds": [
+        "infectious",
+        "dermatology"
+      ]
+    },
+    {
+      "caseId": 591,
+      "categoryIds": [
+        "infectious",
+        "pediatrics"
+      ]
+    },
+    {
+      "caseId": 592,
+      "categoryIds": [
+        "infectious",
+        "neurology"
+      ]
+    },
+    {
+      "caseId": 593,
+      "categoryIds": [
+        "musculoskeletal_rheumatology",
+        "infectious"
+      ]
+    },
+    {
+      "caseId": 594,
+      "categoryIds": [
+        "emergency",
+        "neurology"
+      ]
+    },
+    {
+      "caseId": 595,
+      "categoryIds": [
+        "emergency"
+      ]
+    },
+    {
+      "caseId": 596,
+      "categoryIds": [
+        "emergency",
+        "respiratory"
+      ]
+    },
+    {
+      "caseId": 597,
+      "categoryIds": [
+        "psychiatry"
+      ]
+    },
+    {
+      "caseId": 598,
+      "categoryIds": [
+        "psychiatry"
+      ]
+    },
+    {
+      "caseId": 599,
+      "categoryIds": [
+        "psychiatry",
+        "emergency"
+      ]
+    },
+    {
+      "caseId": 600,
+      "categoryIds": [
+        "psychiatry",
+        "neurology"
+      ]
+    },
+    {
+      "caseId": 601,
+      "categoryIds": [
+        "psychiatry",
+        "obgyn"
+      ]
+    },
+    {
+      "caseId": 602,
+      "categoryIds": [
+        "eye_ent"
+      ]
+    },
+    {
+      "caseId": 603,
+      "categoryIds": [
+        "eye_ent",
+        "pediatrics"
+      ]
+    },
+    {
+      "caseId": 604,
+      "categoryIds": [
+        "eye_ent"
+      ]
+    },
+    {
+      "caseId": 605,
+      "categoryIds": [
+        "eye_ent"
+      ]
+    },
+    {
+      "caseId": 606,
+      "categoryIds": [
+        "eye_ent"
+      ]
+    },
+    {
+      "caseId": 607,
+      "categoryIds": [
+        "respiratory"
+      ]
+    },
+    {
+      "caseId": 608,
+      "categoryIds": [
+        "respiratory",
+        "emergency"
+      ]
+    },
+    {
+      "caseId": 609,
+      "categoryIds": [
+        "respiratory",
+        "infectious"
+      ]
+    },
+    {
+      "caseId": 610,
+      "categoryIds": [
+        "respiratory"
+      ]
+    },
+    {
+      "caseId": 611,
+      "categoryIds": [
+        "musculoskeletal_rheumatology"
+      ]
+    },
+    {
+      "caseId": 612,
+      "categoryIds": [
+        "musculoskeletal_rheumatology"
+      ]
+    },
+    {
+      "caseId": 613,
+      "categoryIds": [
+        "musculoskeletal_rheumatology"
+      ]
+    },
+    {
+      "caseId": 614,
+      "categoryIds": [
+        "musculoskeletal_rheumatology"
+      ]
+    },
+    {
+      "caseId": 615,
+      "categoryIds": [
+        "renal_urology",
+        "hematology_oncology"
+      ]
+    },
+    {
+      "caseId": 616,
+      "categoryIds": [
+        "renal_urology"
+      ]
+    },
+    {
+      "caseId": 617,
+      "categoryIds": [
+        "renal_urology",
+        "emergency"
+      ]
+    },
+    {
+      "caseId": 618,
+      "categoryIds": [
+        "renal_urology",
+        "endocrine"
+      ]
+    },
+    {
+      "caseId": 619,
+      "categoryIds": [
+        "renal_urology",
+        "emergency"
+      ]
+    },
+    {
+      "caseId": 620,
+      "categoryIds": [
+        "hematology_oncology",
+        "obgyn"
+      ]
+    },
+    {
+      "caseId": 621,
+      "categoryIds": [
+        "hematology_oncology"
+      ]
+    },
+    {
+      "caseId": 622,
+      "categoryIds": [
+        "endocrine",
+        "neurology"
+      ]
+    },
+    {
+      "caseId": 623,
+      "categoryIds": [
+        "emergency"
+      ]
+    },
+    {
+      "caseId": 624,
+      "categoryIds": [
+        "emergency"
+      ]
+    },
+    {
+      "caseId": 625,
+      "categoryIds": [
+        "infectious",
+        "gastroenterology"
+      ]
+    },
+    {
+      "caseId": 626,
+      "categoryIds": [
+        "infectious",
+        "pediatrics"
+      ]
+    },
+    {
+      "caseId": 627,
+      "categoryIds": [
+        "infectious",
+        "respiratory"
+      ]
+    },
+    {
+      "caseId": 628,
+      "categoryIds": [
+        "infectious",
+        "pediatrics"
+      ]
+    },
+    {
+      "caseId": 629,
+      "categoryIds": [
+        "pediatrics",
+        "infectious"
+      ]
+    },
+    {
+      "caseId": 630,
+      "categoryIds": [
+        "infectious",
+        "dermatology",
+        "pediatrics"
+      ]
+    },
+    {
+      "caseId": 631,
+      "categoryIds": [
+        "infectious",
+        "pediatrics"
+      ]
+    },
+    {
+      "caseId": 632,
+      "categoryIds": [
+        "gastroenterology",
+        "infectious"
+      ]
+    },
+    {
+      "caseId": 633,
+      "categoryIds": [
+        "neurology",
+        "infectious"
+      ]
+    },
+    {
+      "caseId": 634,
+      "categoryIds": [
+        "neurology"
+      ]
+    },
+    {
+      "caseId": 635,
+      "categoryIds": [
+        "neurology"
+      ]
+    },
+    {
+      "caseId": 636,
+      "categoryIds": [
+        "psychiatry"
+      ]
+    },
+    {
+      "caseId": 637,
+      "categoryIds": [
+        "psychiatry",
+        "pediatrics"
+      ]
+    },
+    {
+      "caseId": 638,
+      "categoryIds": [
+        "psychiatry",
+        "pediatrics"
+      ]
+    },
+    {
+      "caseId": 639,
+      "categoryIds": [
+        "eye_ent",
+        "endocrine"
+      ]
+    },
+    {
+      "caseId": 640,
+      "categoryIds": [
+        "eye_ent"
+      ]
+    },
+    {
+      "caseId": 641,
+      "categoryIds": [
+        "eye_ent"
+      ]
+    },
+    {
+      "caseId": 642,
+      "categoryIds": [
+        "respiratory"
+      ]
+    },
+    {
+      "caseId": 643,
+      "categoryIds": [
+        "respiratory"
+      ]
+    },
+    {
+      "caseId": 644,
+      "categoryIds": [
+        "gastroenterology"
+      ]
+    },
+    {
+      "caseId": 645,
+      "categoryIds": [
+        "gastroenterology"
+      ]
+    },
+    {
+      "caseId": 646,
+      "categoryIds": [
+        "musculoskeletal_rheumatology",
+        "infectious",
+        "pediatrics"
+      ]
+    },
+    {
+      "caseId": 647,
+      "categoryIds": [
+        "cardiology"
+      ]
+    },
+    {
+      "caseId": 648,
+      "categoryIds": [
+        "cardiology"
+      ]
+    },
+    {
+      "caseId": 649,
+      "categoryIds": [
+        "cardiology"
+      ]
+    },
+    {
+      "caseId": 650,
+      "categoryIds": [
+        "hematology_oncology"
+      ]
+    },
+    {
+      "caseId": 651,
+      "categoryIds": [
+        "hematology_oncology"
+      ]
+    },
+    {
+      "caseId": 652,
+      "categoryIds": [
+        "pediatrics",
+        "musculoskeletal_rheumatology"
+      ]
+    },
+    {
+      "caseId": 653,
+      "categoryIds": [
+        "pediatrics",
+        "gastroenterology"
+      ]
+    },
+    {
+      "caseId": 654,
+      "categoryIds": [
+        "pediatrics",
+        "gastroenterology"
+      ]
+    },
+    {
+      "caseId": 655,
+      "categoryIds": [
+        "pediatrics",
+        "gastroenterology"
+      ]
+    },
+    {
+      "caseId": 656,
+      "categoryIds": [
+        "dermatology"
+      ]
+    },
+    {
+      "caseId": 657,
+      "categoryIds": [
+        "dermatology",
+        "infectious"
+      ]
+    },
+    {
+      "caseId": 658,
+      "categoryIds": [
+        "dermatology"
+      ]
+    },
+    {
+      "caseId": 659,
+      "categoryIds": [
+        "dermatology"
+      ]
+    },
+    {
+      "caseId": 660,
+      "categoryIds": [
+        "dermatology"
+      ]
+    },
+    {
+      "caseId": 661,
+      "categoryIds": [
+        "pediatrics",
+        "hematology_oncology"
+      ]
     }
   ]
 }
