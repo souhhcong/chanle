@@ -182,7 +182,7 @@ A monochrome print palette with three highlighter inks applied as marks over tex
 
 ## Typography
 
-**Print Font:** Be Vietnam Pro (with ui-sans-serif, system-ui) at 400, 500, 700, 900
+**Print Font:** Be Vietnam Pro (with ui-sans-serif, system-ui) at 400, 500, 700, 900; self-hosted from `assets/fonts/`, one file per weight covering Latin and Vietnamese (never split by Unicode range, which made accented letters render in a fallback font)
 
 **Character:** One dense Vietnamese-native grotesque carries the whole page, set heavy and tight for the mode words and the answer, and plain at 500 for the player's guesses. Numerals are tabular throughout.
 

@@ -10,6 +10,10 @@ const publicFiles = new Map([
   ["/revision-data.json", ["revision-data.json", "application/json; charset=utf-8"]],
   ["/case-difficulty.json", ["case-difficulty.json", "application/json; charset=utf-8"]],
   ["/assets/logo.svg", ["assets/logo.svg", "image/svg+xml"]],
+  ["/assets/fonts/be-vietnam-pro-400.woff2", ["assets/fonts/be-vietnam-pro-400.woff2", "font/woff2"]],
+  ["/assets/fonts/be-vietnam-pro-500.woff2", ["assets/fonts/be-vietnam-pro-500.woff2", "font/woff2"]],
+  ["/assets/fonts/be-vietnam-pro-700.woff2", ["assets/fonts/be-vietnam-pro-700.woff2", "font/woff2"]],
+  ["/assets/fonts/be-vietnam-pro-900.woff2", ["assets/fonts/be-vietnam-pro-900.woff2", "font/woff2"]],
   ["/404.html", ["404.html", "text/html; charset=utf-8"]],
   ["/__preview/", ["scripts/preview.html", "text/html; charset=utf-8"]],
 ]);

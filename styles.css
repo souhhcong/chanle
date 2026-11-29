@@ -1,3 +1,9 @@
+/* Self-hosted, one file per weight covering Latin and Vietnamese, so accented letters never render in a fallback font. */
+@font-face { font-family: "Be Vietnam Pro"; font-style: normal; font-weight: 400; font-display: swap; src: url("assets/fonts/be-vietnam-pro-400.woff2") format("woff2"); }
+@font-face { font-family: "Be Vietnam Pro"; font-style: normal; font-weight: 500; font-display: swap; src: url("assets/fonts/be-vietnam-pro-500.woff2") format("woff2"); }
+@font-face { font-family: "Be Vietnam Pro"; font-style: normal; font-weight: 700; font-display: swap; src: url("assets/fonts/be-vietnam-pro-700.woff2") format("woff2"); }
+@font-face { font-family: "Be Vietnam Pro"; font-style: normal; font-weight: 900; font-display: swap; src: url("assets/fonts/be-vietnam-pro-900.woff2") format("woff2"); }
+
 :root {
   color-scheme: light;
   --paper: #ecece7;
